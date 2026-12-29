@@ -1,0 +1,1918 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kişisel Portfolyo Web Sitesi | Berke Mert ÖZTÜRK</title>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="img/favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="icon" href="img/favicon-16.png" type="image/png" sizes="16x16">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" sizes="180x180">
+    <meta name="description" content="Kişisel projelerimi, eğitim geçmişimi ve deneyimlerimi paylaştığım portfolyo web sitem.">
+    <meta name="keywords" content="Yazılım,Tasarım,Portfolyo,Portföy,CV">
+    <meta name="author" content="Berke Mert Öztürk">
+    <meta name="theme-color" content="#09090b" id="meta-theme-color">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <script>
+        (function () {
+            var root = document.documentElement;
+            var theme = 'dark';
+            try {
+                var saved = localStorage.getItem('theme');
+                if (saved === 'light' || saved === 'dark') theme = saved;
+            } catch (e) {}
+            root.setAttribute('data-theme', theme);
+            root.classList.add('js');
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://i.ytimg.com">
+    <link rel="preconnect" href="https://www.youtube-nocookie.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER BAŞLANGIÇ-->
+        <a class="skip-link" href="#main">İçeriğe geç</a>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="#home" class="logo"><span class="logo-mark" aria-hidden="true"><i class="bx bx-code-alt"></i></span><span class="logo-text">Berke Mert <span>ÖZTÜRK</span></span></a>
+
+            <nav class="navbar" id="primary-nav" aria-label="Ana menü">
+                <a href="#home" class="active">Ana Sayfa</a>
+                <div class="nav-item">
+                    <a href="#education" class="nav-link" aria-haspopup="true">Eğitim</a>
+                    <div class="nav-dropdown">
+                        <a href="#certificates">Sertifikalar</a>
+                    </div>
+                </div>
+                <a href="#experience">Deneyim</a>
+                <a href="#services">Hizmetler</a>
+                <div class="nav-item">
+                    <a href="#blog" class="nav-link" aria-haspopup="true">Blog</a>
+                    <div class="nav-dropdown">
+                        <a href="#youtube-videos">YouTube İçerikleri</a>
+                        <a href="#gallery">Fotoğraf Albümü</a>
+                    </div>
+                </div>
+                <a href="#projects">Projeler</a>
+                <a href="#skills">Yetenekler</a>
+                <a href="#testimonials">Sizden Gelenler</a>
+                <a href="#contact">İletişim</a>
+            </nav>
+
+            <div class="header-actions">
+                <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Açık temaya geç" aria-pressed="false">
+                    <i class="bx bx-sun icon-sun" aria-hidden="true"></i>
+                    <i class="bx bx-moon icon-moon" aria-hidden="true"></i>
+                </button>
+                <button type="button" class="menu-toggle" id="menu-icon" aria-label="Menüyü aç" aria-expanded="false" aria-controls="primary-nav">
+                    <i class="bx bx-menu" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+    <!-- HEADER BİTİŞ-->
+
+    <!-- ANASAYFA BÖLÜMÜ BAŞLANGIÇ-->
+    <section class="home" id="home" aria-labelledby="home-title">
+        <div class="home-content">
+            <h1 id="home-title">Merhaba, ben Berke</h1>
+            <h3 class="text-animation">Ben <span></span></h3>
+            <div class="hero-bio-group">
+                <p class="hero-bio">İstanbul Üniversitesi, "Yönetim Bilişim Sistemleri (MIS)" mezunuyum. Gazi Üniversitesi’nden aldığım "Pedagojik Formasyon" eğitimi ile "Bilgisayar ve Öğretim Teknolojileri (BÖTE)" öğretmeni unvanına sahip oldum.</p>
+                <p class="hero-bio">Disiplinler arası bir yaklaşımla; yazılım, UI/UX tasarımı ve web geliştirme süreçlerini birleştirerek teknik ve estetik açıdan nitelikli projeler geliştiriyorum. WordPress, SEO, sosyal medya yönetimi ve içerik üretimi konularındaki yetkinliklerimi, çözüm odaklı ve iş birliğine açık çalışma prensibimle birleştiriyorum.</p>
+                <p class="hero-bio">Mesleki becerilerimin yanı sıra bilgisayar donanımları ve sistem mimarileri konusundaki uzmanlığımı danışmanlık düzeyinde paylaşıyor; yeni teknolojileri yakından takip ediyorum. Ayrıca Diablo serisi özelinde, Blizzard oyun kültürünü ve dijital oyun dünyasını uzun yıllardır tutkuyla takip eden bir oyunseverim.</p>
+            </div>
+            <div class="social-icons" aria-label="Sosyal medya bağlantıları">
+                <a href="https://medium.com/@starlordberke" target="_blank" rel="noopener noreferrer" aria-label="Medium"><i class="bx bxl-medium" aria-hidden="true"></i></a>
+                <a href="https://github.com/StarLordBerke" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bx bxl-github" aria-hidden="true"></i></a>
+                <a href="https://www.behance.net/StarLordBerke" target="_blank" rel="noopener noreferrer" aria-label="Behance"><i class="bx bxl-behance" aria-hidden="true"></i></a>
+                <a href="https://tr.pinterest.com/StarLordBerke/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i class="bx bxl-pinterest-alt" aria-hidden="true"></i></a>
+                <a href="https://www.twitch.tv/gamemegatv" target="_blank" rel="noopener noreferrer" aria-label="Twitch"><i class="bx bxl-twitch" aria-hidden="true"></i></a>
+                <a href="https://www.youtube.com/@sibermega" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="bx bxl-youtube" aria-hidden="true"></i></a>
+                <a href="https://x.com/StarLordBerke" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bx bxl-twitter" aria-hidden="true"></i></a>
+                <a href="https://www.facebook.com/starlordberke/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bx bxl-facebook" aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com/starlordberke2/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bx bxl-instagram" aria-hidden="true"></i></a>
+                <a href="https://www.linkedin.com/in/starlordberke/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin" aria-hidden="true"></i></a>
+                <a href="https://www.sibermega.com.tr" target="_blank" rel="noopener noreferrer" aria-label="Siber Mega web sitesi"><i class="bx bx-world" aria-hidden="true"></i></a>
+                <a href="https://linktr.ee/StarLordBerke" target="_blank" rel="noopener noreferrer" aria-label="Linktree"><i class="bx bx-link" aria-hidden="true"></i></a>
+            </div>
+            <div class="btn-group">
+                <a href="Berke_Mert_Ozturk_CV.pdf" target="_blank" rel="noopener" class="btn" type="application/pdf">CV</a>
+                <a href="https://www.behance.net/gallery/252832797/Portfolyo-2026" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Portfolyo</a>
+                <a href="mailto:berkemertozturk1997@gmail.com" class="btn btn-secondary">İletişime Geçin</a>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <img src="img/Berke_G%C3%B6zl%C3%BCkl%C3%BC_Kare.jpeg" alt="Berke Mert ÖZTÜRK profil fotoğrafı." width="380" height="380" fetchpriority="high" loading="eager" decoding="async">
+        </div>
+    </section>
+
+    <!-- ANASAYFA BÖLÜMÜ BİTİŞ -->
+
+
+    <!-- EĞİTİM BÖLÜMÜ BAŞLANGIÇ -->
+    <section class="education" id="education" aria-labelledby="education-title">
+        <div class="section-head" data-reveal>
+            <h2 class="heading" id="education-title">Eğitim</h2>
+            <div class="skills-header">
+        <p>"Akademik geçmişim, sertifikalarım ve eğitim faaliyetlerim."</p>
+        <div class="header-line"></div>
+    </div>
+        </div>
+
+        <div class="timeline-items" data-reveal>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2012-2016</div>
+                <div class="timeline-content">
+                    <h3>Sınav Eğitim Kurumları</h3>
+                    <h4>
+Lise - Fen Bilimleri (MF)</h4>
+                    <p>Sınav Lisesi Fen Bilimleri (MF) bölümünden mezuniyetimle birlikte matematik ve fen bilimlerinde kazandığım güçlü analitik altyapıyı, disiplinli çalışma alışkanlığı ve problem çözme becerileriyle pekiştirdim. Akademik sürecimi sadece teorik bilgilerle sınırlı tutmayıp; resim, tiyatro, satranç, bilişim ve teknoloji ile okul korosu gibi çok yönlü sosyal topluluklarda aktif rol alarak ekip çalışması ve liderlik yetkinliklerimi geliştirdim. Hem sayısal disipline hakim hem de kültürel birikimi yüksek bir profil olarak, edindiğim bu çok yönlü bakış açısını projelerime yansıtmayı hedefliyorum.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2018-2022</div>
+                <div class="timeline-content">
+                    <h3>
+Ankara Hacı Bayram Veli Üniversitesi</h3>
+<h4>Lisans - Turizm İşletmeciliği</h4>
+                    <p>Ankara Hacı Bayram Veli Üniversitesi Turizm İşletmeciliği bölümündeki eğitimi, işletme yönetimi, stratejik planlama ve liderlik yetkinliklerini kazanmak amacıyla büyük katkı sağladı. Akademik sürecim boyunca girişimcilik, dijital pazarlama ve sosyal medya alanlarındaki etkinliklerle vizyonumu genişletirken; "Turizm Sektöründe Dijitalleşme" başlıklı bitirme projemde yazılım ve teknolojinin sektörel dönüşümünü derinlemesine analiz ettim. Aldığım bu eğitimle, teknik dünya ile işletme disiplini arasında köprü kurarak teknoloji odaklı projelerde stratejik bir yönetim bakış açısı geliştirdim.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2020-2022</div>
+                <div class="timeline-content">
+                    <h3>Anadolu Üniversitesi</h3>
+                    <h4>Ön Lisans - Web Tasarım ve Kodlama</h4>
+                    <p>Anadolu Üniversitesi Web Tasarım ve Kodlama bölümündeki eğitimim süresince, modern web teknolojileri ve kullanıcı deneyimi odaklı tasarım prensipleri üzerine uzmanlaşarak profesyonel bir teknik altyapı oluşturdum. HTML, CSS ve JavaScript temellerinin yanı sıra WordPress, Wix ve e-ticaret platformlarını kullanarak işlevsel projeler geliştirirken; SEO, dijital pazarlama ve sosyal medya yönetimi stratejileriyle projelerimin dijital görünürlüğünü artırma yetisi kazandım. Web Developer ve Designer olma hedefiyle yürüttüğüm bu süreçte, estetik tasarımı kodlama disipliniyle birleştirerek kullanıcı ihtiyaçlarına hitap eden, yüksek performanslı ve responsive çözümler üretme becerilerimi pekiştirdim.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2020-2023</div>
+                <div class="timeline-content">
+                    <h3>Atatürk Üniversitesi</h3>
+                    <h4>Ön Lisans - Bilgisayar Programcılığı</h4>
+                    <p>Atatürk Üniversitesi Bilgisayar Programcılığı eğitimim süresince C, Java ve Python dillerinden veritabanı yönetimi ve mobil uygulama geliştirmeye kadar geniş bir yelpazede teknik derinlik kazanarak güçlü bir algoritmik temel oluşturdum. Yazılım geliştirme ve sistem analizi yetkinliklerimi, Adobe Creative Cloud (Photoshop, Illustrator, After Effects, Premiere Pro) araçlarındaki uzmanlığımla birleştirerek teknik projelerimi görsel bir estetikle destekleme becerisi edindim. Hem kodlama hem de grafik tasarım disiplinlerini harmanladığım bu süreçte, tasarım portfolyomu Behance ve Pinterest gibi platformlarda sergileyerek yazılım çözümlerini kullanıcı odaklı ve etkileyici görsel dünyalarla buluşturan donanımlı bir programcı profili geliştirdim.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2020-2024</div>
+                <div class="timeline-content">
+                    <h3>İstanbul Üniversitesi</h3>
+                    <h4>Lisans - Yönetim Bilişim Sistemleri (MIS)</h4>
+                    <p>İstanbul Üniversitesi Yönetim Bilişim Sistemleri bölümünde, işletme yönetimi ile bilgisayar bilimlerini sentezleyen hibrit bir eğitim alarak teknoloji ve stratejiyi buluşturan profesyonel bir temel inşa ettim. Bu süreçte Python ve Flutter gibi dillerle çok platformlu yazılım geliştirme yetkinliği kazanırken; veri bilimi, yapay zeka ve makine öğrenmesi üzerine yoğunlaşarak veriden anlamlı öngörüler çıkarma becerilerimi geliştirdim. Muhasebe, finans, istatistik ve olasılık gibi derslerle desteklediğim bu teknik altyapı sayesinde, karmaşık verileri analiz edebilen ve işletme ihtiyaçlarına teknolojik çözümler üretebilen çok yönlü bir bakış açısı edindim. Geliştirdiğim projeleri GitHub’da paylaşmanın yanı sıra, Udemy için hazırladığım eğitimlerle teknik birikimimi hem yazılımcı hem de stratejist kimliğimle profesyonel dünyaya aktarmaya devam ediyorum.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2022-2023</div>
+                <div class="timeline-content">
+                    <h3>
+Gazi Üniversitesi</h3>
+                    <h4>Pedagojik Formasyon</h4>
+                    <p>Gazi Üniversitesi’nde tamamladığım Pedagojik Formasyon eğitimiyle, teknik birikimimi öğretim metodolojileri ve etkili iletişim becerileriyle birleştirerek "Bilişim Teknolojileri ve Yazılım Öğretmeni" yetkinliği kazandım. Bu süreci ODTÜ Bilgeİş "Teknoloji ile Öğretim (e-Teach)" eğitimiyle destekleyerek; Web 2.0 araçlarının derslere entegrasyonu ve dijital araçlarla etkileşimli öğrenme ortamları tasarımı konularında uzmanlaştım. Pedagojik formasyonumu teknolojiyle harmanlayan bu birikim sayesinde, karmaşık teknik bilgileri her seviyeye uygun, dijital odaklı ve verimli bir şekilde aktarma becerisi edindim.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2023-2025</div>
+                <div class="timeline-content">
+                    <h3>Gazi Üniversitesi</h3>
+                    <h4>Yüksek Lisans - Yönetim Bilişim Sistemleri (MIS)</h4>
+                    <p>Gazi Üniversitesi bünyesinde devam ettiğim Yönetim Bilişim Sistemleri Yüksek Lisans programıyla, yazılım ve işletme disiplinlerini en üst seviyede harmanlayarak kendi yazılım şirketimi kurma vizyonum doğrultusunda stratejik adımlar atmaktayım. Bu akademik süreçte bir yandan Python, veri yönetimi ve ileri web teknolojileri ile teknik derinliğimi artırırken; diğer yandan girişimcilik, e-ticaret ve dijital pazarlama çalışmalarıyla yönetimsel yetkinliklerimi güçlendiriyorum. Front-end geliştirme alanındaki uzmanlığımı Adobe Creative Cloud (XD, Photoshop, Illustrator, After Effects) ve Figma araçlarıyla destekleyerek, teknik projelerimi kullanıcı deneyimi (UI/UX) odaklı estetik bir boyuta taşıyor; yazılımın mutfağından stratejik yönetimine kadar tüm süreçleri kapsayan bütünsel bir portfolyo inşa ediyorum.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2025-2026</div>
+                <div class="timeline-content">
+                    <h3>
+Marmara Üniversitesi</h3>
+                    <h4>YÖK Veri Analizi Okulu - Yapay Zeka ve Makine Öğrenmesi Modülü </h4>
+                    <p>YÖK koordinasyonunda yürütülen Veri Analizi Okulu kapsamında, yapay zeka ve makine öğrenmesi odaklı ileri düzey veri bilimi eğitimime devam ederek teknik yetkinliklerimi modern veri mimarileriyle güçlendiriyorum. İstatistiksel temelleri Python ekosistemi (Pandas, NumPy) ile birleştirerek veri temizleme, ön işleme ve keşifçi veri analizi süreçlerinde uzmanlaşırken; denetimli ve denetimsiz öğrenme algoritmalarından (regresyon, sınıflandırma, kümeleme) derin öğrenmeye kadar geniş bir yelpazede uygulamalı projeler geliştiriyorum. Özellikle LLM (Büyük Dil Modelleri), RAG (Retrieval-Augmented Generation) sistemleri ve yapay zeka ajanları gibi güncel teknolojiler üzerine yoğunlaşarak, veriyi stratejik kararlara dönüştüren ve otonom çözümler üreten yenilikçi bir veri bilimci kimliği kazanmayı hedefliyorum.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2025-2029</div>
+                <div class="timeline-content">
+                    <h3>
+Atatürk Üniversitesi</h3>
+                    <h4>Lisans - Grafik Sanatlar</h4>
+                    <p>Atatürk Üniversitesi Grafik Sanatlar bölümündeki eğitimimle, görsel iletişimi estetik ve düşünsel bir bütün olarak ele alıp fikirleri anlamlı hikâyelere dönüştürme yetisi kazandım. Afiş, katalog ve tipografi çalışmalarından dijital illüstrasyona kadar geniş bir yelpazede teknik becerilerimi geliştirirken; tasarımı sadece bir çıktı değil, kullanıcı odaklı bir çözüm ve anlatım biçimi olarak kavradım. Adobe Photoshop ve Illustrator gibi araçlardaki uzmanlığımı atölye disipliniyle harmanlayarak, her projenin teknik mükemmelliğinin yanı sıra güçlü bir mesaj ve sanatsal derinlik taşımasını sağlayan profesyonel bir tasarım vizyonu edindim.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2025-2029</div>
+                <div class="timeline-content">
+                    <h3>Anadolu Üniversitesi</h3>
+                    <h4>Lisans - Görsel İletişim Tasarımı</h4>
+                    <p>Anadolu Üniversitesi Görsel İletişim Tasarımı bölümündeki eğitimimle, görsel dili stratejik bir iletişim aracına dönüştürerek karmaşık mesajları estetik ve etkili hikâyelere dönüştürme yetkinliği kazandım. Grafik tasarım, tipografi, fotoğraf ve video kurgu disiplinlerini disiplinler arası bir yaklaşımla ele alırken; Adobe ekosistemindeki teknik uzmanlığımı hedef kitle analizine dayalı yaratıcı problem çözme becerileriyle pekiştirdim. Tasarımın sadece görsellikten ibaret olmadığı bilinciyle, eleştirel bir bakış açısı geliştirerek dijital medya platformları için kullanıcı odaklı, anlam yüklü ve yüksek etkileşimli içerikler üretme konusundaki vizyonumu profesyonel bir düzeye taşıdım.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- EĞİTİM BÖLÜMÜ BİTİŞ -->
+
+
+    <!-- TOPLULUK FAALİYETLERİM BÖLÜMÜ BAŞLAGIÇ-->
+    <section class="education" id="community" aria-labelledby="community-title">
+        <div class="section-head" data-reveal>
+            <h2 class="heading" id="community-title">Topluluk <span>Faaliyetleri</span> </h2>
+            <div class="skills-header">
+        <p>"Bilgi ve deneyimlerimi geniş kitlelerle paylaşarak toplumsal fayda yaratmayı hedeflediğim gönüllülük projeleri ve topluluk odaklı çalışmalarım."</p>
+        <div class="header-line"></div>
+    </div>
+        </div>
+
+        <div class="timeline-items" data-reveal>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2021-2023</div>
+                <div class="timeline-content">
+                    <h3>Core Team Member</h3>
+                    <h4>
+Google Developer Students Club AHBV</h4>
+                    <p>GDSC Ankara Hacı Bayram Veli Üniversitesi topluluğunda üç yıldır sürdürdüğüm Core Team üyeliğim boyunca, teknik birikimimi topluluk yönetimi ve organizasyonel liderlik becerileriyle birleştirme fırsatı buldum. Yazılım geliştirme, yapay zeka, mobil ve web teknolojileri odaklı etkinliklerin planlanmasından mentor iletişimine, içerik stratejilerinden katılımcı etkileşimine kadar geniş bir yelpazede aktif sorumluluk alarak sürdürülebilir bir bilgi paylaşım ekosistemine katkı sağladım. Bu süreçte edindiğim ekip koordinasyonu, zaman yönetimi ve kriz çözme deneyimleri, teknik donanımımı profesyonel bir liderlik vizyonuyla pekiştirmemi sağlayarak beni çok yönlü bir profesyonel kimliğe hazırladı.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2022-2023</div>
+                <div class="timeline-content">
+                    <h3>Member</h3>
+                    <h4>Girişimci Liderler Topluluğu AHBV</h4>
+                    <p>Girişimci Liderler Topluluğu bünyesinde geçirdiğim süreç, pandemi dönemiyle birlikte hız kazanan dijital dönüşüm dinamiklerini anlama ve girişimcilik ekosistemine entegre olma noktasında dönüm noktam oldu. Çevrim içi seminerler ve atölyeler aracılığıyla sektör profesyonelleriyle doğrudan iletişim kurarak; e-ticaret, dijital pazarlama ve liderlik gibi kritik alanlarda güncel bir vizyon edindim. Teorik bilgiyi deneyimli isimlerin tecrübeleriyle harmanlayarak kendi girişim yol haritamı şekillendirmeye başlarken; aynı zamanda zaman yönetimi, takım çalışması ve hedef odaklı strateji geliştirme gibi profesyonel yetkinliklerimi üst seviyeye taşıdım.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2024-2025</div>
+                <div class="timeline-content">
+                    <h3>Member</h3>
+                    <h4>AHBV Yönetim Bilişim Sistemleri Topluluğu</h4>
+                    <p>AHBV Yönetim Bilişim Sistemleri Topluluğu bünyesinde katıldığım seminer ve konferanslar, akademik bilgilerimi sektörün güncel trendleri ve iş dünyasının beklentileriyle harmanlamamı sağladı. Topluluk aracılığıyla yazılım ve işletmenin kesişim noktası olan "YBS" disiplinini derinlemesine tanıyarak, kariyer hedefimi web programlama üzerine odakladım; aynı zamanda girişimcilik, e-ticaret ve dijital pazarlama gibi konularda stratejik bir vizyon kazandım. Bilgisayar bilimleri ile işletme yönetimini birleştiren bu hibrit yapının gücünü uzman isimlerden dinleyerek, teknoloji odaklı projelerde hem teknik hem de yönetsel açıdan fark yaratacak çok yönlü bir profesyonel kimlik inşa ettim.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- TOPLULUK FAALİYETLERİM BÖLÜMÜ BİTİŞ-->
+
+
+    <!-- SERTİFİKALAR BÖLÜMÜ BAŞLANGIÇ -->
+   <section id="certificates" class="certificates" aria-labelledby="certificates-title">
+    <div class="section-head" data-reveal>
+        <h2 class="heading" id="certificates-title">Başarılarım & <span>Sertifikalarım</span></h2>
+        <div class="skills-header">
+        <p>"Teknik yetkinliklerimi ve sektörel uzmanlığımı kanıtlayan, profesyonel gelişim yolculuğumdaki başarı dolu dönüm noktaları."</p></div>
+        <div class="header-line"></div>
+    </div>
+
+    <div class="certificates-container" data-reveal>
+        
+        <a class="cert-item" href="img/sertifika1.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika1.jpg" alt=" Yapay Zeka ve Teknoloji Akademisi Mezuniyet Sertifikam" loading="lazy" decoding="async" width="1667" height="1178">
+            </div>
+            <div class="cert-details">
+                <h4>Veri Bilimi Programı Mezuniyeti</h4>
+                <span>Google Yapay Zeka ve Teknoloji Akademisi - 2025</span>
+            </div>
+        </a>
+
+        <a class="cert-item" href="img/sertifika2.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika2.jpg" alt="Yetgen Öğretmen Eğitimi Sertifikam" loading="lazy" decoding="async" width="4444" height="3144">
+            </div>
+            <div class="cert-details">
+                <h4>Yetgen Öğretmen Eğitimi</h4>
+                <span>Yetgen & MEF - 2025</span>
+            </div>
+        </a>
+
+        <a class="cert-item" href="img/sertifika10.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika10.jpg" alt="Sertifika" loading="lazy" decoding="async" width="3308" height="2339">
+            </div>
+            <div class="cert-details">
+                <h4>HTML5 ile Web Geliştirme</h4>
+                <span>BTK Akademi - 2023</span>
+            </div>
+        </a>
+
+        <a class="cert-item" href="img/sertifika4.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika4.jpg" alt="Sertifika" loading="lazy" decoding="async" width="3308" height="2339">
+            </div>
+            <div class="cert-details">
+                <h4>CSS Temelleri</h4>
+                <span>BTK Akademi - 2025</span>
+            </div>
+        </a>
+
+        <a class="cert-item" href="img/sertifika9.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika9.jpg" alt="Sertifika" loading="lazy" decoding="async" width="3308" height="2339">
+            </div>
+            <div class="cert-details">
+                <h4>Versiyon Kontrolleri: Git ve Github</h4>
+                <span>BTK Akademi - 2023</span>
+            </div>
+        </a>
+
+        <a class="cert-item" href="img/sertifika12.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika12.jpg" alt="Sertifika" loading="lazy" decoding="async" width="3308" height="2339">
+            </div>
+            <div class="cert-details">
+                <h4>Proje ve Risk Yönetimi</h4>
+                <span>BTK Akademi - 2024</span>
+            </div>
+        </a>
+
+        <a class="cert-item" href="img/sertifika3.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika3.jpg" alt="Sertifika" loading="lazy" decoding="async" width="2200" height="1700">
+            </div>
+            <div class="cert-details">
+                <h4>Google Cybersecurity</h4>
+                <span>Google & Coursera - 2025</span>
+            </div>
+        </a>
+
+        <a class="cert-item" href="img/sertifika11.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika11.jpg" alt="Sertifika" loading="lazy" decoding="async" width="2200" height="1700">
+            </div>
+            <div class="cert-details">
+                <h4>Google Proje Yönetimi</h4>
+                <span>Google & Coursera - 2023</span>
+            </div>
+        </a>
+
+        <a class="cert-item" href="img/sertifika5.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika5.jpg" alt="Sertifika" loading="lazy" decoding="async" width="2200" height="1700">
+            </div>
+            <div class="cert-details">
+                <h4>Google Digital Marketing
+& E-commerce</h4>
+                <span>Google & Coursera - 2025</span>
+            </div>
+        </a>
+
+        <a class="cert-item" href="img/sertifika6.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika6.jpg" alt="Sertifika" loading="lazy" decoding="async" width="2200" height="1700">
+            </div>
+            <div class="cert-details">
+                <h4>Google Advanced Data
+Analytics</h4>
+                <span>Google & Coursera - 2025</span>
+            </div>
+        </a>
+
+        <a class="cert-item" href="img/sertifika13.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika13.jpg" alt="Enstitü İstanbul İSMEK Javascript ile Etkileşimli Web Arayüz Geliştirme sertifikam" loading="lazy" decoding="async" width="1600" height="1130">
+            </div>
+            <div class="cert-details">
+                <h4>Javascript ile Etkileşimli Web Arayüz Geliştirme</h4>
+                <span>Enstitü İstanbul İSMEK - 8.04.2026</span>
+            </div>
+        </a>
+
+        <a class="cert-item" href="img/sertifika14.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika14.jpg" alt="Enstitü İstanbul İSMEK Web Önyüz Geliştirme (Front End Development) sertifikam" loading="lazy" decoding="async" width="1600" height="1130">
+            </div>
+            <div class="cert-details">
+                <h4>Web Önyüz Geliştirme (Front End Development)</h4>
+                <span>Enstitü İstanbul İSMEK - 21.04.2026</span>
+            </div>
+        </a>
+
+        <a class="cert-item" href="img/sertifika15.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika15.jpg" alt="Enstitü İstanbul İSMEK Photoshop ile Web Arayüz Tasarımı sertifikam" loading="lazy" decoding="async" width="1600" height="1130">
+            </div>
+            <div class="cert-details">
+                <h4>Photoshop ile Web Arayüz Tasarımı</h4>
+                <span>Enstitü İstanbul İSMEK - 2025-2026</span>
+            </div>
+        </a>
+
+        <a class="cert-item" href="img/sertifika16.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika16.jpg" alt="Yükseköğretim Kurulu Veri Analizi Okulu Panel Veri Analizi başarı belgem" loading="lazy" decoding="async" width="1600" height="1131">
+            </div>
+            <div class="cert-details">
+                <h4>Panel Veri Analizi</h4>
+                <span>Yükseköğretim Kurulu &amp; Marmara Üniversitesi - 2025-2026</span>
+            </div>
+        </a>
+
+        <a class="cert-item" href="img/sertifika17.jpg" data-lightbox="cert">
+            <div class="cert-rect-box">
+                <img src="img/sertifika17.jpg" alt="Yükseköğretim Kurulu Veri Analizi Okulu Yapay Zekâ ve Makine Öğrenmesi başarı belgem" loading="lazy" decoding="async" width="1600" height="1131">
+            </div>
+            <div class="cert-details">
+                <h4>Yapay Zekâ ve Makine Öğrenmesi</h4>
+                <span>Yükseköğretim Kurulu &amp; Marmara Üniversitesi - 2025-2026</span>
+            </div>
+        </a>
+
+    </div>
+
+    <div class="btn-container">
+        <a href="https://drive.google.com/drive/folders/18WGn2xuQckH1a2ZpGesRKiGZB-mdQIPL?usp=sharing" class="btn">Tüm Sertifikalar</a>
+    </div>
+</section>
+    <!-- SERTİFİKALAR BÖLÜMÜ BİTİŞ -->
+
+
+    <!-- DENEYİM BÖLÜMÜ BAŞLANGIÇ -->
+    <section class="education" id="experience" aria-labelledby="experience-title">
+        <div class="section-head" data-reveal>
+            <h2 class="heading" id="experience-title">Deneyim</h2>
+            <div class="skills-header">
+        <p>"Teknoloji alanında edindiğim deneyimler ve başarılarım."</p>
+        <div class="header-line"></div>
+    </div>
+        </div>
+
+        <div class="timeline-items" data-reveal>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2022-2023</div>
+                <div class="timeline-content">
+                    <h3>Stajyer Öğretmen</h3>
+                    <h4>
+Çankaya Borsa İstanbul Mesleki ve Teknik Anadolu Lisesi</h4>
+                    <p>Çankaya Borsa İstanbul Mesleki ve Teknik Anadolu Lisesi’ndeki stajyer öğretmenlik sürecim, pedagojik teorileri sınıf içi pratiklerle birleştirdiğim ve öğretmenlik mesleğinin rehberlik boyutunu derinlemesine deneyimlediğim öğretici bir dönem oldu. Eğitim teknolojilerini, grafik tasarım araçlarını ve yazılım uygulamalarını ders anlatım süreçlerine entegre ederek dijital destekli, etkili bir öğrenme ortamı oluşturma yetkinliği kazandım. Yıllık plan hazırlama ve sınıf yönetimi gibi operasyonel süreçlerin yanı sıra; öğrenci psikolojisini anlama, bireysel farklılıklara uygun iletişim modelleri geliştirme ve okul kültürüne dair organizasyonel sorumluluklar üstlenme konularında mesleki bir olgunluk edinerek eğitimci kimliğimi pekiştirdim.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2023-2025</div>
+                <div class="timeline-content">
+                    <h3>Freelance Graphic Designer / Web Developer</h3>
+                    <h4>
+ Bionluk / Fiverr</h4>
+                    <p>Bionluk ve Fiverr platformundaki çalışmalarım, dijital tasarım ve yazılım yetkinliklerimi ticari projelerle buluşturduğum, müşteri odaklı bir profesyonel gelişim süreci sunmaktadır. Mevcut süreçte Adobe ekosistemindeki uzmanlığımı kullanarak logo, banner, illüstrasyon ve animasyonlu intro tasarımları üzerine özgün çözümler üretiyor; estetikle fonksiyonelliği bir araya getiren marka kimlikleri inşa ediyorum. Gelecek vizyonum doğrultusunda, hizmet yelpazemi WordPress çözümlerinin yanı sıra HTML, CSS, JavaScript, PHP ve ASP.NET gibi dillerle geliştirilmiş özel web projelerine genişletmeyi hedefliyorum. Farklı sektörlerden gelen taleplere yönelik esnek üretim yapma fırsatı bulduğum bu mecra; müşteri ilişkileri yönetimi, zaman planlaması ve profesyonel iş teslimi gibi konularda girişimci kimliğimi güçlendirmektedir.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2023-2025</div>
+                <div class="timeline-content">
+                    <h3>
+İçerik Üreticisi (Content Creator)</h3>
+                    <h4>YouTube</h4>
+                    <p>YouTube içerik üreticiliği sürecim, dijital dünyada fikir aşamasından yayın sonrasına kadar tüm prodüksiyon ve yönetim basamaklarını kapsayan çok yönlü bir deneyim oldu. Adobe Premiere Pro, Photoshop ve Audacity gibi araçlarla profesyonel kurgu ve görsel tasarım süreçlerini yönetirken; SEO, anahtar kelime analizi ve YouTube algoritmaları üzerine yoğunlaşarak içeriklerimin görünürlüğünü stratejik olarak artırdım. Sadece teknik prodüksiyonla sınırlı kalmayıp; topluluk yönetimi, izleyici etkileşimi ve marka dili oluşturma gibi sosyal medya iletişimi konularında derinlemesine yetkinlik kazandım. Bu süreç, bana yaratıcı disiplini stratejik planlamayla birleştirerek dijital ekosistemde sürdürülebilir ve hedef kitle odaklı bir varlık göstermeyi öğretti.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2023-2025</div>
+                <div class="timeline-content">
+                    <h3>Eğitmen</h3>
+                    <h4>Udemy</h4>
+                    <p>Udemy platformu üzerinde kurguladığım eğitimlerle, yazılım ve tasarım dünyasındaki birikimimi "Bilişim ve Öğretim Teknolojileri Öğretmenliği" vizyonuyla harmanlayarak geniş bir öğrenci kitlesine aktarıyorum. Başlangıç seviyesindeki kullanıcılar için Blogger, Wix ve WordPress gibi içerik yönetim sistemleri üzerinden hızlı çözüm üretme süreçlerini öğrettiğim setlerle başladığım bu yolculuğu; HTML, CSS, JavaScript ve PHP gibi temel web teknolojilerini kapsayan teknik eğitimlerle derinleştirmeyi hedefliyorum. Karmaşık yapıları sade ve uygulama odaklı bir anlatımla sunarak, hem bireysel gelişimi destekleyen hem de sektöre donanımlı yetenekler kazandıran bir dijital öğrenme ekosistemi inşa ediyorum.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2024-2025</div>
+                <div class="timeline-content">
+                    <h3>
+Trainee</h3>
+                    <h4>Yapay Zeka ve Teknoloji Akademisi</h4>
+                    <p>Yapay Zeka ve Teknoloji Akademisi bünyesinde aldığım eğitimle, Python tabanlı veri bilimi ve makine öğrenmesi süreçlerini çok disiplinli bir perspektifle ele alıyorum. İstatistiksel analiz, veri temizleme ve görselleştirme yetkinliklerimi; Unity ve Blender gibi araçlar üzerinden oyun verisi modelleme ve kullanıcı davranışı analiziyle harmanlayarak teknoloji odaklı hibrit bir uzmanlık inşa ediyorum. Teknik becerilerimi proje yönetimi, girişimcilik, İngilizce iletişim ve oyun sanatı (2D/3D tasarım) eğitimleriyle destekleyerek; veriyi sadece analiz eden değil, aynı zamanda yaratıcı ve stratejik çıktılara dönüştürebilen donanımlı bir veri bilimi kariyeri için sağlam bir temel oluşturuyorum.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2025-2026</div>
+                <div class="timeline-content">
+                    <h3>Satış, Pazarlama ve Tanıtım Uzmanı</h3>
+                    <h4>Fabrika 3D / Maker Fabrika</h4>
+                    <p>Fabrika 3D ve Maker Fabrika bünyesinde, Ar-Ge firmaları ve Teknofest takımları gibi inovasyon odaklı girişimlerin prototipleme süreçlerini hızlandıran 3D baskı çözümlerinde stratejik bir rol üstlenmekteyim. Pazarlama ve Tanıtım Uzmanı olarak, markanın dijital görünürlüğünü artırmak adına web sitesi tasarımı, kurumsal grafik çalışmaları ve hedef kitle odaklı sosyal medya reklam stratejilerini bütünleşik bir yaklaşımla yönetiyorum. 3D yazıcı teknolojilerinin teknik gücünü, yaratıcı dijital içerikler ve modern pazarlama metotlarıyla birleştirerek; markanın kurumsal kimliğini güçlendirme ve fikirlerin fiziksel ürüne dönüşme sürecinde geniş kitlelere ulaşma hedeflerine öncülük ediyorum.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">09/2026-11/2026</div>
+                <div class="timeline-content">
+                    <h3>Yazılım ve Yapay Zeka Stajyeri</h3>
+                    <h4>Software Persona</h4>
+                    <p>Software Persona bünyesinde gerçekleştirdiğim çevrimiçi Yazılım Stajı kapsamında; backend geliştirme, JavaScript ile modern web geliştirme, API geliştirme, veritabanı yönetimi ve SQL ile Android/iOS mobil uygulama geliştirme alanlarında çalışmalar yaptım. Danışman eşliğinde yürütülen proje sürecinde GitHub üzerinden versiyon kontrolü, kodlama, kod inceleme, test, hata ayıklama, dokümantasyon ve raporlama gibi yazılım geliştirme yaşam döngüsünün farklı aşamalarında görev aldım; ekip çalışması ve danışman geri bildirimleriyle projelerin planlanması, geliştirilmesi ve iyileştirilmesi süreçlerine katkı sağladım.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">11/2026-Günümüz</div>
+                <div class="timeline-content">
+                    <h3>Bilişim Teknolojileri Öğretmeni</h3>
+                    <h4>Yenimahalle Halk Eğitimi Merkezi</h4>
+                    <p>Yenimahalle Halk Eğitimi Merkezi bünyesinde Bilişim Teknolojileri Öğretmeni olarak görev yapıyorum. Bilgisayar İşletmenliği (Operatörlüğü) kursunda kursiyerlere bilgisayar donanımı ve temel bilgisayar kullanımı, işletim sistemi ve dosya yönetimi, Microsoft Word ile belge hazırlama ve düzenleme, Microsoft Excel ile tablo oluşturma ve temel veri işlemleri, Microsoft PowerPoint ile sunum hazırlama, internet kullanımı, e-posta ve dijital iletişim ile bilgi güvenliği ve güvenli internet kullanımı konularında teorik bilgileri uygulamalı çalışmalarla destekleyerek eğitim veriyorum. Teknolojiyi herkes için daha anlaşılır ve erişilebilir hâle getirmeyi, bilgi ve deneyimlerimi paylaşarak kursiyerlerin dijital yetkinliklerini geliştirmelerine katkıda bulunmayı amaçlıyorum.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- DENEYİM BÖLÜMÜ BİTİŞ-->
+
+
+    <!-- HİZMETLER BÖLÜMÜ BAŞLANGIÇ -->
+    <section id="services" class="services" aria-labelledby="services-title">
+    <div class="section-head" data-reveal>
+        <h2 class="heading" id="services-title">Hizmetler</h2>
+        <div class="skills-header">
+        <p>"Dijital dünyadaki hedeflerinize ulaşmanız için teknik uzmanlığımı ve yaratıcı vizyonumu birleştirerek sunduğum profesyonel çözüm paketlerim."</p>
+        <div class="header-line"></div>
+    </div>
+    </div>
+
+    <div class="services-container" data-reveal>
+
+        <div class="services-box">
+            <div class="services-info">
+                <h4>Front-End Geliştirme</h4>
+                <p>Modern teknolojiler (React, Next.js) kullanarak hızlı, kullanıcı dostu ve tüm cihazlarla uyumlu (responsive) web arayüzleri geliştiriyorum.</p>
+            </div>
+        </div>
+
+        <div class="services-box">
+            <div class="services-info">
+                <h4>UI/UX Tasarım</h4>
+                <p>Kullanıcı deneyimini ön planda tutan, estetik ve işlevsel arayüz tasarımları oluşturarak dijital ürünlerin başarısını artırıyorum.</p>
+            </div>
+        </div>
+
+        <div class="services-box">
+            <div class="services-info">
+                <h4>Grafik Tasarım</h4>
+                <p>Marka kimliğini yansıtan görsel materyaller, sosyal medya içerikleri ve dijital grafikler hazırlıyorum.</p>
+            </div>
+        </div>
+
+        <div class="services-box">
+            <div class="services-info">
+                <h4>İçerik Stratejisi</h4>
+                <p>Hedef kitleye hitap eden, SEO uyumlu içerik planlamaları ve dijital pazarlama stratejileri geliştiriyorum.</p>
+            </div>
+        </div>
+
+        <div class="services-box">
+            <div class="services-info">
+                <h4>BT Danışmanlığı</h4>
+                <p>Donanım seçimi, sistem kurulumu ve teknolojik altyapı ihtiyaçlarınız için profesyonel danışmanlık sunuyorum.</p>
+            </div>
+        </div>
+
+        <div class="services-box">
+            <div class="services-info">
+                <h4>WordPress Sistemleri</h4>
+                <p>Özel temalar ve eklentilerle desteklenmiş, kolay yönetilebilir ve yüksek performanslı WordPress tabanlı web siteleri kuruyorum.</p>
+            </div>
+        </div>
+
+        <div class="services-box">
+            <div class="services-info">
+                <h4>Bilgisayar Bilimi Eğitimi</h4>
+                <p>Geleceğin Teknolojilerini Bugünden Öğretiyorum Bireysel ve kurumsal düzeyde; temel bilgisayar okuryazarlığından ileri seviye yazılım eğitimlerine kadar, dijital dünyada fark yaratmanızı sağlayacak kapsamlı ve pratik eğitim programları sunuyorum.</p>
+            </div>
+        </div>
+
+        <div class="services-box">
+            <div class="services-info">
+                <h4>İçerik Üretimi</h4>
+                <p>Siber Mega ile teknolojiyi, Game Mega ile oyun dünyasını dijitalin merkezine taşıyorum. Twitch, YouTube ve Instagram'da hedef kitleye dokunan özgün içerikler üreterek; video, metin ve görsel tasarımlarla dijital ekosistemde güçlü ve etkileşimi yüksek bir varlık inşa ediyorum.</p>
+            </div>
+        </div>
+
+        <div class="services-box">
+            <div class="services-info">
+                <h4>Sosyal Medya Yönetimi</h4>
+                <p>Dijital Topluluklarınızı Profesyonelce Yönetiyorum Markanızın sosyal medya hesaplarını stratejik planlama, veri analizi ve yaratıcı kampanyalarla büyüterek; takipçilerinizle sürdürülebilir bir bağ kurmanızı ve marka bilinirliğinizi artırmanızı sağlıyorum.</p>
+            </div>
+        </div>
+
+        <div class="services-box">
+            <div class="services-info">
+                <h4>3D Baskı ve Tarama Hizmetleri</h4>
+                <p>Fabrika3D ve Maker Fabrika çatıları altında, ortaklarım İsmail Eren AKKUŞ ve Halil KARADENİZ ile birlikte dijital tasarımları yüksek hassasiyetli 3D baskı teknolojileriyle fiziksel dünyaya taşıyoruz. Profesyonel 3D tarama ve prototipleme çözümlerimizle, endüstriyel parçalardan kişiselleştirilmiş projelere uzanan geniş bir yelpazede yenilikçi üretim süreçlerini yönetiyoruz. Teknik uzmanlığımızı modern malzeme çeşitliliğiyle birleştirerek, fikirlerinizi seri üretime uygun ve yüksek performanslı somut çıktılara dönüştürüyoruz.</p>
+            </div>
+        </div>
+
+        <div class="services-box">
+            <div class="services-info">
+                <h4>Fotoğrafçılık</h4>
+                <p>Amatör fotoğrafçılık, hem akıllı telefonun pratikliği hem de fotoğraf makinesinin manuel kontrol imkanlarını birleştirerek dünyayı özgün bir bakış açısıyla kaydetme sanatıdır. Bu hobide teknik donanımdan ziyade ışığı doğru kullanmak, kompozisyon kurallarını uygulamak ve anın hikayesini yakalamak ön plandadır. Cihaz ayrımı yapmaksızın farklı açılar denemek ve çekim sonrası ufak dokunuşlarla kareleri işlemek, görsel estetik algınızı geliştirerek sıradan anları kalıcı birer sanata dönüştürmenize olanak tanır.</p>
+            </div>
+        </div>
+
+        <div class="services-box">
+            <div class="services-info">
+                <h4>E-Ticaret ve Dijital Pazarlama</h4>
+                <p>E-ticaret ve dijital pazarlama alanlarında aktif olarak yer alıyor, markaların dijital dünyadaki görünürlüğünü artırmak ve satış stratejilerini optimize etmek üzerine çalışıyorum. Veri analizi, kullanıcı deneyimi ve hedef kitle odaklı kampanyalar geliştirerek, dijital platformlarda sürdürülebilir büyüme sağlayan çözümler üretiyorum. Dinamik pazar koşullarına uyum sağlayan yenilikçi yaklaşımlarla, markaların dijital ekosistemdeki rekabet gücünü en üst seviyeye taşımayı hedefliyorum.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+    <!-- HİZMETLER BÖLÜMÜ BİTİŞ -->
+
+
+    
+     <!-- BLOG BÖLÜMÜ  BAŞLANGIÇ -->
+    <section id="blog" class="blog" aria-labelledby="blog-title">
+    <div class="section-head" data-reveal>
+        <h2 class="heading" id="blog-title">Son <span>Yazılarım</span></h2>
+        <div class="skills-header">
+        <p>"Teknolojinin ve içerik üretiminin geleceğine dair derinlemesine incelemeler, rehberler ve kişisel deneyimlerim."</p>
+        <div class="header-line"></div>
+    </div></div>
+
+    <div class="blog-container" data-reveal>
+        
+        <div class="blog-card">
+            <div class="blog-img-box">
+                <img src="img/Blog1.jpg" alt="İşlemci" loading="lazy" decoding="async" width="720" height="412">
+            </div>
+            <div class="blog-content">
+                <h3>Dijital Beynin İçine Yolculuk: CPU Gerçekten Ne Yapar?</h3>
+                <p>İşlemciler, dijital dünyanın görünmeyen gücü ve bilgisayarın beyni olarak tüm sistemin yönetimini üstlenir. Milyarlarca transistörü sayesinde saniyede milyarlarca komutu işleyen bu donanım; veri aktarımı, hesaplama ve çoklu görev yönetimi gibi kritik süreçleri saniyeler içinde gerçekleştirir. Modern işlemciler, çok çekirdekli yapılarıyla performansı maksimize ederken, sistemin karar verici merkezi olarak dijital dünyadaki benzersiz rolünü sürdürür.</p>
+                <a href="https://medium.com/@starlordberke/dijital-beynin-i%CC%87%C3%A7ine-yolculuk-cpu-ger%C3%A7ekten-ne-yapar-c0e3e45e9d88" class="read-more">Devamını Oku <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+        
+        <div class="blog-card">
+            <div class="blog-img-box">
+                <img src="img/Blog7.jpg" alt="RAM" loading="lazy" decoding="async" width="1128" height="752">
+            </div>
+            <div class="blog-content">
+                <h3>Bilgisayarın Geçici Hafızası: RAM Nedir?</h3>
+                <p>Günümüzde bilgisayarlar, akıllı telefonlar ve diğer dijital cihazlar hayatımızın ayrılmaz bir parçası haline gelmiştir. Bu cihazların hızlı ve verimli çalışabilmesi için birçok donanım bileşeni birlikte görev yapar. Bu bileşenlerden en önemlilerinden biri RAM (Random Access Memory) yani Rastgele Erişimli Bellektir. </p>
+                <a href="https://starlordberke.medium.com/bilgisayar%C4%B1n-ge%C3%A7ici-haf%C4%B1zas%C4%B1-ram-nedir-4dc7c416cb03" class="read-more">Devamını Oku <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+
+        <div class="blog-card">
+            <div class="blog-img-box">
+                <img src="img/Blog3.jpg" alt="Anakart" loading="lazy" decoding="async" width="720" height="480">
+            </div>
+            <div class="blog-content">
+                <h3>Bilgisayarın Omurgası: Anakartın Yapısı ve İşlevi</h3>
+                <p>Günümüzde dijital dünyanın merkezinde yer alan bilgisayar sistemleri, birçok karmaşık bileşenin bir araya gelmesiyle çalışır. Bu bileşenler arasında, diğerlerinden ayrılan bir yapı vardır ki, o olmadan hiçbir işlem yapılması mümkün değildir: Anakart. Bilgisayarın iç kısmına bakıldığında dikkat çeken en büyük ve karmaşık yapı olan anakart, yalnızca donanım bileşenlerini üzerinde barındırmaz; aynı zamanda bu bileşenler arasında köprü görevi gören, enerji dağıtımını ve veri iletişimini yöneten temel sistemdir. Anakart, tıpkı bir şehir planı gibi her bileşenin yerini belirler, iletişim yollarını düzenler ve bilgisayarın sorunsuz çalışmasını sağlar. Bu yönüyle anakart, bilgisayarın yalnızca fiziksel değil, işlevsel omurgasıdır.</p>
+                <a href="https://medium.com/@starlordberke/bilgisayar%C4%B1n-omurgas%C4%B1-anakart%C4%B1n-yap%C4%B1s%C4%B1-ve-i%CC%87%C5%9Flevi-1a57ded7a4f9" class="read-more">Devamını Oku <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+
+        <div class="blog-card">
+            <div class="blog-img-box">
+                <img src="img/Blog2.jpg" alt="Vercel App" loading="lazy" decoding="async" width="1201" height="513">
+            </div>
+            <div class="blog-content">
+                <h3>Vercel App ile Web Uygulamalarınızı Hızla Yayınlayın!</h3>
+                <p>Web geliştirme dünyası sürekli bir evrim geçiriyor ve bu hızlı değişim, web uygulamalarını etkili bir şekilde yayınlamanın önemini artırıyor. Geliştiriciler, kullanıcıların ihtiyaçlarına hızlıca yanıt verebilmek ve rekabeti geride bırakabilmek için daha hızlı ve verimli çözümler arıyor. İşte tam bu noktada, Vercel App devreye giriyor. Vercel, modern web uygulamalarını kolayca dağıtmak ve yönetmek için tasarlanmış güçlü bir platformdur.</p>
+                <a href="https://medium.com/@starlordberke/vercel-app-ile-web-uygulamalar%C4%B1n%C4%B1z%C4%B1-h%C4%B1zla-yay%C4%B1nlay%C4%B1n-a6bdf46348a8" class="read-more">Devamını Oku <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+
+        <div class="blog-card">
+            <div class="blog-img-box">
+                <img src="img/Blog8.jpg" alt="Flutter" loading="lazy" decoding="async" width="528" height="396">
+            </div>
+            <div class="blog-content">
+                <h3>Flutter’ı Birlikte Kuralım ve Kullanalım!</h3>
+                <p>Flutter’ı çok faydalı buluyorum. Geliştiricilere, hem iOS hem de Android için tek bir kod tabanıyla çalışabilme şansı sunması, gerçekten büyük bir avantaj. Kullanıcı arayüzü oluştururken sunduğu zengin widget seçenekleri ve hot reload özelliği, uygulama geliştirme sürecini hem keyifli hem de verimli kılıyor. Açık kaynak olması da topluluk desteği ile sürekli gelişmesine olanak tanıyor. Kısacası, modern ve etkili uygulamalar oluşturmak için harika bir araç!</p>
+                <a href="https://starlordberke.medium.com/flutter%C4%B1-birlikte-kural%C4%B1m-ve-kullanal%C4%B1m-e96d76bb8956" class="read-more">Devamını Oku <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+
+        <div class="blog-card">
+            <div class="blog-img-box">
+                <img src="img/Blog9.jpg" alt="Xbox One X" loading="lazy" decoding="async" width="704" height="382">
+            </div>
+            <div class="blog-content">
+                <h3>2023 Senesinde Xbox One Konsolu Satın Alınır mı?</h3>
+                <p>Xbox One oyun konsolu piyasaya sürüldüğü dönem oldukça iyi bir başarı elde etti. Konsol, şuan günümüzde dahi birçok oyuncunun evlerinde mevcut. Çıkış yaptığı dönemi itibariyle Sony firmasının çıkardığı PlayStation 4 konsolu ile karşılaştırılan Xbox One konsolun çok fazla avantajı olduğu gibi, dezavantajları da bulunuyor. Oyun, fiyat ve konsol desteği konusunda önemli seçenekler vaat eden cihazın 2021 senesinde satın alınıp alınmayacağına gelin bir bakalım.</p>
+                <a href="https://starlordberke.medium.com/2021-senesinde-xbox-one-konsolu-sat%C4%B1n-al%C4%B1n%C4%B1r-m%C4%B1-6990ac675b06" class="read-more">Devamını Oku <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+
+        <div class="blog-card">
+            <div class="blog-img-box">
+                <img src="img/Blog4.jpg" alt="Nvidia" loading="lazy" decoding="async" width="3840" height="2160">
+            </div>
+            <div class="blog-content">
+                <h3>En İyi Nvidia Performans Ayarları Nasıl Yapılır?</h3>
+                <p>Nvidia ekran kartlarımızın Call of Duty, PUBG, CS:GO gibi FPS oyunlarında en iyi performansı verebilmesi için yapmamız gereken ayarları bu yazımda sizlere sunacağım.</p>
+                <a href="https://medium.com/@starlordberke/en-i%CC%87yi-nvidia-performans-ayarlar%C4%B1-nas%C4%B1l-yap%C4%B1l%C4%B1r-a1cf4cc933b8" class="read-more">Devamını Oku <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+
+        <div class="blog-card">
+            <div class="blog-img-box">
+                <img src="img/Blog5.jpg" alt="Windows 11" loading="lazy" decoding="async" width="720" height="405">
+            </div>
+            <div class="blog-content">
+                <h3>Windows 11 Nasıl Kurulur? | Windows 10’dan Windows 11’e İşletim Sistemine Yükseltme Nasıl Yapılır?</h3>
+                <p>Windows 11 işletim sistemi resmi olarak yayınlandı. Sizde benim gibi Windows 10 işletim sistemi kullanıyorsanız şimdi sizde hızlı bir şekilde ve tamamen ücretsiz bir şekilde Windows 11’e işletim sistemine geçiş yapabilirsiniz. Bu makalede sizlere kendi deneyimlediğim yoldan Windows 10 işletim sistemi kurulu olan bilgisayarımı nasıl Windows 11’e yükselttiğimi anlatacağım.</p>
+                <a href="https://medium.com/@starlordberke/windows-11-nas%C4%B1l-kurulur-windows-10dan-windows-11-e-i%CC%87%C5%9Fletim-sistemine-y%C3%BCkseltme-nas%C4%B1l-yap%C4%B1l%C4%B1r-797dd7bc70e2" class="read-more">Devamını Oku <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+
+        <div class="blog-card">
+            <div class="blog-img-box">
+                <img src="img/Blog6.jpg" alt="HTML5" loading="lazy" decoding="async" width="450" height="253">
+            </div>
+            <div class="blog-content">
+                <h3>Baştan Sona HTML5 Eğitimi</h3>
+                <p>Herkese merhaba arkadaşlar. Bu yazımda yazılıma yeni başlayacak arkadaşların genellikle ilk tercihi olan HTML konusunda temel kavramları anlayarak sıfırdan ileri seviyelere kadar projeler çıkarmayı sağlayacak bir doküman hazırlamak istedim. Dokümanı hazırlarken; Fahrettin Erdinç hocamın “Yeni Başlayanlar İçin HTML5 ve CSS3” kitabından bolca faydalandım. Hazırsanız HTML yolculuğu başlasın.</p>
+                <a href="https://medium.com/@starlordberke/ba%C5%9Ftan-sona-html5-e%C4%9Fitimi-9867db0ae396" class="read-more">Devamını Oku <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="btn-container">
+        <a href="https://medium.com/@starlordberke" class="btn">Tüm Yazılarım</a>
+    </div>
+</section>
+    <!-- BLOG BÖLÜMÜ  BİTİŞ -->
+
+
+
+    <!-- YOUTUBE KANALI BÖLÜMÜ BAŞLANGIÇ -->
+    <section id="youtube-videos" class="youtube-section" aria-labelledby="youtube-videos-title">
+    <div class="section-head" data-reveal>
+        <h2 class="heading" id="youtube-videos-title">YouTube <span>İçeriklerim</span></h2>
+        <div class="skills-header">
+        <p>"Teknoloji dünyasına dair derinlemesine incelemeler, adım adım uygulama rehberleri ve dijital üretim yolculuğumdaki kişisel deneyimlerimi paylaştığım video içeriklerim."</p>
+        <div class="header-line"></div>
+    </div>
+    </div>
+
+    <div class="videos-grid" data-reveal>
+        <div class="video-card">
+            <div class="video-container">
+                <button type="button" class="video-facade" data-video-id="4SJTiQd_520" data-video-title="Windows 10/11 Format USB&#x27;si Hazırlama! | Format Atma Rehberi" aria-label="Videoyu oynat: Windows 10/11 Format USB&#x27;si Hazırlama! | Format Atma Rehberi">
+                    <img src="https://i.ytimg.com/vi/4SJTiQd_520/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+                    <span class="video-play" aria-hidden="true"><i class="bx bx-play"></i></span>
+                </button>
+            </div>
+            <div class="video-info">
+                <h4>Windows 10/11 Format USB'si Hazırlama! | Format Atma Rehberi</h4>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <div class="video-container">
+                <button type="button" class="video-facade" data-video-id="cFpjBYHAhsA" data-video-title="Epson Yazıcı Mürekkep Donma Sorunu Çözümü! | Epson Donuk Mürekkep Sorunu Çözümü" aria-label="Videoyu oynat: Epson Yazıcı Mürekkep Donma Sorunu Çözümü! | Epson Donuk Mürekkep Sorunu Çözümü">
+                    <img src="https://i.ytimg.com/vi/cFpjBYHAhsA/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+                    <span class="video-play" aria-hidden="true"><i class="bx bx-play"></i></span>
+                </button>
+            </div>
+            <div class="video-info">
+                <h4>Epson Yazıcı Mürekkep Donma Sorunu Çözümü! | Epson Donuk Mürekkep Sorunu Çözümü</h4>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <div class="video-container">
+                <button type="button" class="video-facade" data-video-id="7dZRs99FdOE" data-video-title="Eski Notebooklarınızı Güçlendirin | SSD ve RAM Yükseltmesiyle Şimşek Gibi Hız!" aria-label="Videoyu oynat: Eski Notebooklarınızı Güçlendirin | SSD ve RAM Yükseltmesiyle Şimşek Gibi Hız!">
+                    <img src="https://i.ytimg.com/vi/7dZRs99FdOE/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+                    <span class="video-play" aria-hidden="true"><i class="bx bx-play"></i></span>
+                </button>
+            </div>
+            <div class="video-info">
+                <h4>Eski Notebooklarınızı Güçlendirin | SSD ve RAM Yükseltmesiyle Şimşek Gibi Hız!</h4>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <div class="video-container">
+                <button type="button" class="video-facade" data-video-id="-WvgCtEmqZk" data-video-title="Video Döndürme | Dik Çekilen Videoyu Yan Çevirme! | Vertical to Horizontal" aria-label="Videoyu oynat: Video Döndürme | Dik Çekilen Videoyu Yan Çevirme! | Vertical to Horizontal">
+                    <img src="https://i.ytimg.com/vi/-WvgCtEmqZk/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+                    <span class="video-play" aria-hidden="true"><i class="bx bx-play"></i></span>
+                </button>
+            </div>
+            <div class="video-info">
+                <h4>Video Döndürme | Dik Çekilen Videoyu Yan Çevirme! | Vertical to Horizontal</h4>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <div class="video-container">
+                <button type="button" class="video-facade" data-video-id="TsKfNo9i5g4" data-video-title="Windows 10/11 Bilgisayar Hızlandırma Nasıl Yapılır? | Ücretsiz ve Programsız!" aria-label="Videoyu oynat: Windows 10/11 Bilgisayar Hızlandırma Nasıl Yapılır? | Ücretsiz ve Programsız!">
+                    <img src="https://i.ytimg.com/vi/TsKfNo9i5g4/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+                    <span class="video-play" aria-hidden="true"><i class="bx bx-play"></i></span>
+                </button>
+            </div>
+            <div class="video-info">
+                <h4>Windows 10/11 Bilgisayar Hızlandırma Nasıl Yapılır? | Ücretsiz ve Programsız!</h4>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <div class="video-container">
+                <button type="button" class="video-facade" data-video-id="GAvhpJMNKZs" data-video-title="GitHub Nedir, Nasıl Kullanılır? | Yeni Başlayanlar İçin GitHub Kullanım Rehberi!" aria-label="Videoyu oynat: GitHub Nedir, Nasıl Kullanılır? | Yeni Başlayanlar İçin GitHub Kullanım Rehberi!">
+                    <img src="https://i.ytimg.com/vi/GAvhpJMNKZs/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+                    <span class="video-play" aria-hidden="true"><i class="bx bx-play"></i></span>
+                </button>
+            </div>
+            <div class="video-info">
+                <h4>GitHub Nedir, Nasıl Kullanılır? | Yeni Başlayanlar İçin GitHub Kullanım Rehberi!</h4>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <div class="video-container">
+                <button type="button" class="video-facade" data-video-id="w7Mrchq1U7A" data-video-title="1- HTML Eğitim Seti | HTML5 ile Web Geliştirmeye Giriş" aria-label="Videoyu oynat: 1- HTML Eğitim Seti | HTML5 ile Web Geliştirmeye Giriş">
+                    <img src="https://i.ytimg.com/vi/w7Mrchq1U7A/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+                    <span class="video-play" aria-hidden="true"><i class="bx bx-play"></i></span>
+                </button>
+            </div>
+            <div class="video-info">
+                <h4>1- HTML Eğitim Seti | HTML5 ile Web Geliştirmeye Giriş</h4>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <div class="video-container">
+                <button type="button" class="video-facade" data-video-id="SFHV2DWXOmk" data-video-title="1.1- HTML Eğitim Seti | İşletim Sistemi Tercihi" aria-label="Videoyu oynat: 1.1- HTML Eğitim Seti | İşletim Sistemi Tercihi">
+                    <img src="https://i.ytimg.com/vi/SFHV2DWXOmk/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+                    <span class="video-play" aria-hidden="true"><i class="bx bx-play"></i></span>
+                </button>
+            </div>
+            <div class="video-info">
+                <h4>1.1- HTML Eğitim Seti | İşletim Sistemi Tercihi</h4>
+            </div>
+        </div>
+
+        <div class="video-card">
+            <div class="video-container">
+                <button type="button" class="video-facade" data-video-id="m3YAgtPVCMU" data-video-title="1.2- HTML Eğitim Seti | Neden HTML Öğrenmeliyim?" aria-label="Videoyu oynat: 1.2- HTML Eğitim Seti | Neden HTML Öğrenmeliyim?">
+                    <img src="https://i.ytimg.com/vi/m3YAgtPVCMU/hqdefault.jpg" alt="" loading="lazy" decoding="async" width="480" height="360">
+                    <span class="video-play" aria-hidden="true"><i class="bx bx-play"></i></span>
+                </button>
+            </div>
+            <div class="video-info">
+                <h4>1.2- HTML Eğitim Seti | Neden HTML Öğrenmeliyim?</h4>
+            </div>
+        </div>
+    </div>
+
+<div class="more-projects-wrapper">
+        <div class="more-projects-box" data-reveal>
+            <div class="more-content">
+                <i class="bx bxs-star more-icon" aria-hidden="true"></i>
+                <h3>Siber Mega Markam!</h3>
+                <p>"Siber Mega dünyasına hoş geldiniz! YouTube kanalımda; karmaşık teknolojileri sadeleştiren rehberlerden, en yeni yazılım incelemelerine ve bilişim dünyasına dair derinlemesine analizlere kadar zengin bir içerik yelpazesi sunuyorum. Dijital geleceği birlikte anlamak için ekran başına davetlisiniz."</p>
+                <div class="cta-actions">
+                    <a href="https://www.youtube.com/@sibermega" target="_blank" rel="noopener noreferrer" class="github-full-btn"><i class="bx bxl-youtube" aria-hidden="true"></i>YouTube Kanalıma Abone Ol</a>
+                    <a href="https://www.sibermega.com.tr" target="_blank" rel="noopener noreferrer" class="github-full-btn"><i class="bx bx-world" aria-hidden="true"></i>Web Sitemi Ziyaret Et</a>
+                    <a href="https://www.instagram.com/sibermega4/" target="_blank" rel="noopener noreferrer" class="github-full-btn"><i class="bx bxl-instagram" aria-hidden="true"></i>İnstagram Hesabımı Takip Et</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+    <!-- YOUTUBE KANALI BÖLÜMÜ BİTİŞ-->
+
+
+
+    <!-- FOTOĞRAF ALBÜMÜ BAŞLANGIÇ -->
+    <section id="gallery" class="gallery" aria-labelledby="gallery-title">
+    <div class="section-head" data-reveal>
+        <h2 class="heading" id="gallery-title">Fotoğraf <span>Albümü</span></h2>
+        <div class="skills-header">
+        <p>"Deklanşöre her bastığımda sadece bir kareyi değil, ışığın ve duygunun mükemmel uyumunu yakalayarak zamanı estetik bir hikâyeye dönüştürüyorum."</p>
+        <div class="header-line"></div>
+    </div>
+    </div>
+
+    <div class="gallery-grid" data-reveal>
+        
+        <a class="album-card vertical" href="img/Berke1.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke1.jpg" alt="Dar Koridor" loading="lazy" decoding="async" width="2067" height="3741">
+                <div class="album-date">15 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Dar Koridor</h3>
+            </div>
+        </a>
+
+        <a class="album-card" href="img/Berke3.jpeg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke3.jpeg" alt="Sarı Tehlike" loading="lazy" decoding="async" width="1600" height="900">
+                <div class="album-date">05 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Sarı Tehlike</h3>
+            </div>
+        </a>
+
+        <a class="album-card vertical" href="img/Berke10.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke10.jpg" alt="Şehrin Damarlarında Yolculuk" loading="lazy" decoding="async" width="799" height="1508">
+                <div class="album-date">01 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Şehrin Damarlarında Yolculuk</h3>
+            </div>
+        </a>
+
+        <a class="album-card vertical" href="img/Berke15.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke15.jpg" alt="Dönerin En Saf Hali" loading="lazy" decoding="async" width="897" height="1600">
+                <div class="album-date">01 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Dönerin En Saf Hali</h3>
+            </div>
+        </a>
+
+        <a class="album-card" href="img/Berke11.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke11.jpg" alt="Hipnotize Eden Bakışlar" loading="lazy" decoding="async" width="2040" height="1536">
+                <div class="album-date">05 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Hipnotize Eden Bakışlar</h3>
+            </div>
+        </a>
+
+        <a class="album-card vertical" href="img/Berke13.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke13.jpg" alt="Bir Kadeh, Binbir Hikâye" loading="lazy" decoding="async" width="2288" height="4080">
+                <div class="album-date">01 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Bir Kadeh, Binbir Hikâye</h3>
+            </div>
+        </a>
+
+        <a class="album-card vertical" href="img/Berke14.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke14.jpg" alt="Estergon’dan Kalaba’ya Uzanan Şehir Masalı" loading="lazy" decoding="async" width="897" height="1600">
+                <div class="album-date">01 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Estergon’dan Kalaba’ya Uzanan Şehir Masalı</h3>
+            </div>
+        </a>
+
+        <a class="album-card" href="img/Berke16.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke16.jpg" alt="Sonsuz Bekleyiş" loading="lazy" decoding="async" width="4080" height="2288">
+                <div class="album-date">05 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Sonsuz Bekleyiş</h3>
+            </div>
+        </a>
+
+        <a class="album-card" href="img/Berke20.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke20.jpg" alt="İkna Edemezsin Bakışı" loading="lazy" decoding="async" width="4032" height="3024">
+                <div class="album-date">05 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Beni İkna Edemezsin Bakışı</h3>
+            </div>
+        </a>
+
+        <a class="album-card" href="img/Berke21.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke21.jpg" alt="Saf Merakın Görseli" loading="lazy" decoding="async" width="4032" height="3024">
+                <div class="album-date">05 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Saf Merakın Görseli</h3>
+            </div>
+        </a>
+
+        <a class="album-card vertical" href="img/Berke4.jpeg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke4.jpeg" alt="Alın Terinin Sanata Dönüştüğü Yer" loading="lazy" decoding="async" width="3840" height="5120">
+                <div class="album-date">15 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Alın Terinin Sanata Dönüştüğü Yer</h3>
+            </div>
+        </a>
+
+        <a class="album-card" href="img/Berke25.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke25.jpg" alt="Şehrin Yeni Silüeti" loading="lazy" decoding="async" width="4080" height="2288">
+                <div class="album-date">05 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Şehrin Yeni Silüeti</h3>
+            </div>
+        </a>
+
+        <a class="album-card vertical" href="img/Berke22.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke22.jpg" alt="Güç Uyanıyor" loading="lazy" decoding="async" width="1536" height="2040">
+                <div class="album-date">01 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Güç Uyanıyor</h3>
+            </div>
+        </a>
+
+        <a class="album-card vertical" href="img/Berke23.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke23.jpg" alt="Taştan Hükümdar" loading="lazy" decoding="async" width="897" height="1600">
+                <div class="album-date">01 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Taştan Hükümdar</h3>
+            </div>
+        </a>
+
+        <a class="album-card" href="img/Berke24.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke24.jpg" alt="Geçmişin Bugüne Mirası" loading="lazy" decoding="async" width="4080" height="2288">
+                <div class="album-date">05 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Geçmişin Bugüne Mirası</h3>
+            </div>
+        </a>
+
+        <a class="album-card vertical" href="img/Berke17.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke17.jpg" alt="Rayların Çizdiği Perspektif" loading="lazy" decoding="async" width="2288" height="4080">
+                <div class="album-date">01 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Rayların Çizdiği Perspektif</h3>
+            </div>
+        </a>
+
+        <a class="album-card vertical" href="img/Berke27.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke27.jpg" alt="Sıralı Lambaların Melankolik Yolu" loading="lazy" decoding="async" width="897" height="1600">
+                <div class="album-date">01 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Sıralı Lambaların Melankolik Yolu</h3>
+            </div>
+        </a>
+
+        <a class="album-card" href="img/Berke31.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke31.jpg" alt="Bir Milletin 'Egemenlik' Yemini" loading="lazy" decoding="async" width="4080" height="2288">
+                <div class="album-date">05 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Bir Milletin 'Egemenlik' Yemini</h3>
+            </div>
+        </a>
+
+        <a class="album-card vertical" href="img/Berke29.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke29.jpg" alt="Tarihe Açılan Pencere" loading="lazy" decoding="async" width="2288" height="4080">
+                <div class="album-date">01 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Tarihe Açılan Pencere</h3>
+            </div>
+        </a>
+
+        <a class="album-card" href="img/Berke30.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke30.jpg" alt="Vatanın Kaderinin Yazıldığı Sıralar" loading="lazy" decoding="async" width="4080" height="2288">
+                <div class="album-date">05 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Vatanın Kaderinin Yazıldığı Sıralar</h3>
+            </div>
+        </a>
+
+        <a class="album-card" href="img/Berke32.jpg" data-lightbox="gallery">
+            <div class="album-img">
+                <img src="img/Berke32.jpg" alt="Yükseklerin Gözünden Şehir Silüeti" loading="lazy" decoding="async" width="1600" height="897">
+                <div class="album-date">05 Şub 2026</div>
+            </div>
+            <div class="album-info">
+                <h3>Yükseklerin Gözünden Şehir Silüeti</h3>
+            </div>
+        </a>
+
+        </div>
+
+        <div class="btn-container">
+        <a href="https://drive.google.com/drive/folders/1h5r0u_XYFuSOU1vJ-cBp6PFDbaYaSTjD?usp=sharing" class="btn">Tüm Koleksiyonu Gör</a>
+        </div>
+</section>
+
+<!-- lightboxlar sayfa sonuna taşındı -->
+    <!-- FOTOĞRAF ALBÜMÜ BİTİŞ -->
+    
+
+
+    <!--PROJELER BÖLÜMÜ BAŞLANGIÇ-->
+
+<section id="projects" class="projects" aria-labelledby="projects-title">
+    <div class="section-head" data-reveal>
+        <h2 class="heading" id="projects-title">Öne Çıkan <span>Projelerim</span></h2>
+        <div class="skills-header">
+        <p>"Teknik bilgi birikimimi ve yaratıcı stratejilerimi kullanarak farklı sektörler için ürettiğim, yüksek performanslı ve çözüm odaklı projeler."</p></div>
+        <div class="header-line"></div>
+    </div>
+
+    <div class="project-section" data-reveal>
+        <h3 class="category-subtitle"><i class="bx bx-code-alt" aria-hidden="true"></i> Yazılım Geliştirme</h3>
+        <div class="projects-grid">
+            
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="img/Yazılım1.jpg" alt="Yazılım Projesi 1" loading="lazy" decoding="async" width="1280" height="718">
+                </div>
+                <div class="project-content">
+                    <h4>2021 Dünya Mutluluk Raporu Keşifsel Veri Analizi</h4>
+                    <p>Dünya Mutluluk Raporu verilerini; interaktif grafikler ve korelasyon analizleriyle inceleyen, mutluluğu etkileyen faktörlere odaklanan bir veri analizi projesi.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>SPSS</span>
+                        <span>İstatistiksel Analizler</span>
+                    </div>
+                    <a href="https://www.kaggle.com/code/starlordberke/2021-d-nya-mutluluk-raporu-ke-ifsel-veri-analizi" class="project-btn"><i class="bx bx-globe" aria-hidden="true"></i> Projeye Git</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="img/Yazılım2.jpg" alt="Yazılım Projesi 2" loading="lazy" decoding="async" width="1280" height="853">
+                </div>
+                <div class="project-content">
+                    <h4>Sağlık Teması: Kalp Krizi Analizi ve Tahmini</h4>
+                    <p>Kalp krizi riskini öngörmek için; gelişmiş veri analizi ve makine öğrenmesi modellerinin kullanıldığı, T3 Vakfı Bootcamp sürecinde hazırlanan bir tahminleme projesidir.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>SPSS</span>
+                        <span>İstatistiksel Analizler</span>
+                    </div>
+                    <a href="https://www.kaggle.com/code/starlordberke/sa-l-k-temas-kalp-krizi-analizi-ve-tahmini" class="project-btn"><i class="bx bx-globe" aria-hidden="true"></i> Projeye Git</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="img/Yazılım3.jpg" alt="Yazılım Projesi 3" loading="lazy" decoding="async" width="810" height="456">
+                </div>
+                <div class="project-content">
+                    <h4>Bird 97 2D Oyun Projesi</h4>
+                    <p>Bird 97, Flappy Bird oyun mekaniklerini temel alan bir klon projesidir. Proje; dinamik fizik motoru, engelleme algoritmaları ve akıcı kullanıcı deneyimi (UX) süreçlerini test etmek amacıyla geliştirilmiştir.</p>
+                    <div class="tech-stack">
+                        <span>C#</span>
+                        <span>Unity</span>
+                    </div>
+                    <a href="https://github.com/StarLordBerke4/u97-Bootcamp2023Projesi_2.0" class="project-btn"><i class="bx bx-globe" aria-hidden="true"></i> Projeye Git</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="img/MaviAg.jpg" alt="MaviAğ ana sayfa ekran görüntüsü" loading="lazy" decoding="async" width="1280" height="800">
+                </div>
+                <div class="project-content">
+                    <h4>MaviAğ: Yapay Zeka Destekli Kıyı ve Deniz Atığı Yönetim Platformu</h4>
+                    <p>Kıyı ve deniz yüzeyindeki plastik atıkları görüntü işleme ve veri bilimiyle tespit eden; canlı kirlilik haritası, yapay zeka destekli vatandaş ihbarı ve temizlik ekipleri sevk panelini tek platformda birleştiren çevre teknolojisi uygulaması.</p>
+                    <div class="tech-stack">
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Tailwind CSS</span>
+                        <span>Python</span>
+                    </div>
+                    <a href="https://github.com/StarLordBerke/MaviAg" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="bx bx-globe" aria-hidden="true"></i> Projeye Git</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="img/YesilNobet.jpg" alt="YeşilNöbet ana sayfa ekran görüntüsü" loading="lazy" decoding="async" width="1280" height="800">
+                </div>
+                <div class="project-content">
+                    <h4>YeşilNöbet: Yapay Zeka Destekli Orman Erken Uyarı ve Koruma Platformu</h4>
+                    <p>Kaçak ağaç kesimlerini, yangın sıcak noktalarını ve habitat parçalanmasını bio-akustik sensörler ve Sentinel-2 uydu verileriyle tespit eden; interaktif risk haritası, vatandaş ihbar formu ve OGM karar destek konsolu sunan platform.</p>
+                    <div class="tech-stack">
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Tailwind CSS</span>
+                        <span>Leaflet</span>
+                        <span>Gemini API</span>
+                    </div>
+                    <a href="https://github.com/StarLordBerke/YesilNobet" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="bx bx-globe" aria-hidden="true"></i> Projeye Git</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="img/Vertex3D.jpg" alt="Vertex 3D ana sayfa ekran görüntüsü" loading="lazy" decoding="async" width="1280" height="800">
+                </div>
+                <div class="project-content">
+                    <h4>Vertex 3D: 3D Baskı ve Tasarım Stüdyosu Platformu</h4>
+                    <p>Three.js ile interaktif WebGL model görüntüleme, gerçek zamanlı maliyet ve süre hesaplayıcı ve Google Gemini destekli 3D baskı danışmanı içeren; fikirden endüstriyel prototipe uzanan bir 3D tasarım ve katmanlı üretim stüdyosu vitrini.</p>
+                    <div class="tech-stack">
+                        <span>React</span>
+                        <span>TypeScript</span>
+                        <span>Three.js</span>
+                        <span>Tailwind CSS</span>
+                        <span>Gemini API</span>
+                    </div>
+                    <a href="https://github.com/StarLordBerke/Vertex3D" target="_blank" rel="noopener noreferrer" class="project-btn"><i class="bx bx-globe" aria-hidden="true"></i> Projeye Git</a>
+                </div>
+            </div>
+
+            </div>
+    </div>
+
+    <div class="project-section" data-reveal>
+        <h3 class="category-subtitle"><i class="bx bx-palette" aria-hidden="true"></i> Tasarım & UI/UX</h3>
+        <div class="projects-grid">
+            
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="img/Tasarım1.jpg" alt="Tasarım Projesi" loading="lazy" decoding="async" width="1589" height="893">
+                </div>
+                <div class="project-content">
+                    <h4>Mocivo Coffee Web Sitesi Tasarımı</h4>
+                    <p>Kahve tutkusunu dijital dünyaya taşıyan bu web tasarımı, sıcak renk paleti ve modern arayüzüyle kullanıcıya hem estetik hem de iştah açıcı bir deneyim sunuyor.</p>
+                    <div class="tech-stack">
+                        <span>Figma</span>
+                    </div>
+                    <a href="https://www.behance.net/gallery/192370625/Mocivo-Coffee-Web-Tasarm" class="project-btn"><i class="bx bx-globe" aria-hidden="true"></i> Projeye Git</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="img/Tasarım2.jpg" alt="Yazılım Projesi" loading="lazy" decoding="async" width="1595" height="716">
+                </div>
+                <div class="project-content">
+                    <h4>Meraklı Okur E Ticaret Sitesi Web Tasarımı</h4>
+                    <p>Okuma tutkusunu modern bir alışveriş deneyimiyle birleştiren bu e-ticaret tasarımı, kullanıcı dostu arayüzü ve sade görsel diliyle kitap severlere ferah bir keşif alanı sunuyor.</p>
+                    <div class="tech-stack">
+                        <span>Figma</span>
+                        <span>Adobe Photoshop</span>
+                    </div>
+                    <a href="https://www.behance.net/gallery/198442677/Merakl-Okur-E-Ticaret-Sitesi-Web-Tasarm" class="project-btn"><i class="bx bx-globe" aria-hidden="true"></i> Projeye Git</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="img/Tasarım3.jpg" alt="Yazılım Projesi" loading="lazy" decoding="async" width="1104" height="456">
+                </div>
+                <div class="project-content">
+                    <h4>Jeff Bezos Portfolyo Web Sitesi Tasarımı</h4>
+                    <p>Profesyonel bir duruşu modern bir dijital kimlikle birleştiren bu portfolyo tasarımı, dinamik yapısı ve kurumsal estetiğiyle kullanıcıya hem güven hem de etkileyici bir görsel deneyim sunuyor.</p>
+                    <div class="tech-stack">
+                        <span>Adobe Photoshop</span>
+                    </div>
+                    <a href="https://www.behance.net/gallery/188581033/Jeff-Bezos-Portfolyo-Web-Sitesi-Tasarm" class="project-btn"><i class="bx bx-globe" aria-hidden="true"></i> Projeye Git</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="img/TheItalianDinerLogoKapak2.jpg" alt="Yazılım Projesi" loading="lazy" decoding="async" width="1600" height="1195">
+                </div>
+                <div class="project-content">
+                    <h4>The Italian Diner Logo Tasarımı</h4>
+                    <p>Geleneksel İtalyan estetiğini modern bir dokunuşla harmanlayan bu logo tasarımı, sıcak ve davetkar bir yemek kültürünü sade ve ikonik bir görsel dille yansıtıyor.</p>
+                    <div class="tech-stack">
+                        <span>Adobe Illustrator</span>
+                    </div>
+                    <a href="https://www.behance.net/gallery/152451415/The-Italian-Diner-Logo-Tasarm" class="project-btn"><i class="bx bx-globe" aria-hidden="true"></i> Projeye Git</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="img/BerkeOzturkCreativeLogoKapak.jpg" alt="Yazılım Projesi" loading="lazy" decoding="async" width="1600" height="1195">
+                </div>
+                <div class="project-content">
+                    <h4>Berke Ozturk Logo Tasarımı</h4>
+                    <p>Modern ve minimalist bir yaklaşımı yansıtan bu logo tasarımı, geometrik formların estetik uyumuyla güçlü ve akılda kalıcı bir kurumsal kimlik sunuyor.</p>
+                    <div class="tech-stack">
+                        <span>Adobe Illustrator</span>
+                    </div>
+                    <a href="https://www.behance.net/gallery/245048063/Berke-Ozturk-Creative-Logo-Tasarm" class="project-btn"><i class="bx bx-globe" aria-hidden="true"></i> Projeye Git</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img-container">
+                    <img src="img/SunHoldingLogoKapak.jpg" alt="Yazılım Projesi" loading="lazy" decoding="async" width="1600" height="1195">
+                </div>
+                <div class="project-content">
+                    <h4>Sun Holding Logo Tasarımı</h4>
+                    <p>Kurumsal kimliğe modern bir bakış açısı getiren bu tasarım, güneşin enerjisini ve holdingin köklü yapısını minimalist çizgilerle birleştirerek prestijli bir duruş sergiliyor.</p>
+                    <div class="tech-stack">
+                        <span>Adobe Illustrator</span>
+                    </div>
+                    <a href="https://www.behance.net/gallery/152456361/Sun-Holding-Logo-Tasarm" class="project-btn"><i class="bx bx-globe" aria-hidden="true"></i> Projeye Git</a>
+                </div>
+            </div>
+            
+
+            </div>
+    </div>
+</section>
+
+<!-- Github ve Adobe Behance Yönlendirmesi -->
+<div class="more-projects-wrapper">
+        <div class="more-projects-box" data-reveal>
+            <div class="more-content">
+                <i class="bx bxs-star more-icon" aria-hidden="true"></i>
+                <h3>Daha Fazla Proje</h3>
+                <p>"Teknik kod yapılarımı GitHub üzerinden, görsel ve yaratıcı projelerimi ise Behance profilimden inceleyebilirsiniz. Her iki platform da sürekli öğrenme, deneme ve dijital dünyada değer üretme sürecimin farklı bir boyutunu temsil ediyor."</p>
+                <div class="cta-actions">
+                    <a href="https://github.com/StarLordBerke4" target="_blank" rel="noopener noreferrer" class="github-full-btn"><i class="bx bxl-github" aria-hidden="true"></i>GitHub'da Tüm Projeler</a>
+                    <a href="https://www.behance.net/StarLordBerke" target="_blank" rel="noopener noreferrer" class="github-full-btn"><i class="bx bxl-behance" aria-hidden="true"></i>Behance'te Tüm Projeler</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--PROJELER BÖLÜMÜ BİTİŞ-->
+   
+
+    <!-- YETENEKLER BÖLÜMÜ BAŞLANGIÇ -->
+    <section id="skills" class="skills" aria-labelledby="skills-title">
+    <div class="section-head" data-reveal>
+        <h2 class="heading" id="skills-title">Yetenekler</h2>
+        <div class="skills-header">
+        <p>"Modern, ölçeklenebilir uygulamalar geliştirmek için kullandığım teknolojiler ve araçlar."</p>
+        <div class="header-line"></div>
+    </div>
+    </div>
+
+    <div class="skills-container" data-reveal>
+        
+        <div class="skills-card">
+            <div class="category-title">
+                <i class="bx bx-code-alt" aria-hidden="true"></i> Frontend
+            </div>
+            <div class="skills-grid">
+                <div class="skill-item"><div class="skill-dot"></div>HTML5</div>
+                <div class="skill-item"><div class="skill-dot"></div>CSS3</div>
+                <div class="skill-item"><div class="skill-dot"></div>JavaScript</div>
+                <div class="skill-item"><div class="skill-dot"></div>AngularJS</div>
+                <div class="skill-item"><div class="skill-dot"></div>Next.js</div>
+                <div class="skill-item"><div class="skill-dot"></div>TypeScript</div>
+                <div class="skill-item"><div class="skill-dot"></div>Tailwind CSS</div>
+                <div class="skill-item"><div class="skill-dot"></div>Bootstrap</div>
+            </div>
+        </div>
+
+        <div class="skills-card">
+            <div class="category-title">
+                <i class="bx bx-server" aria-hidden="true"></i> Backend
+            </div>
+            <div class="skills-grid">
+                <div class="skill-item"><div class="skill-dot"></div>C#</div>
+                <div class="skill-item"><div class="skill-dot"></div>Python</div>
+            </div>
+        </div>
+
+        <div class="skills-card">
+            <div class="category-title">
+                <i class="bx bx-data" aria-hidden="true"></i> Veritabanları
+            </div>
+            <div class="skills-grid">
+                <div class="skill-item"><div class="skill-dot"></div>MSSQL</div>
+                <div class="skill-item"><div class="skill-dot"></div>SQL</div>
+            </div>
+        </div>
+
+        <div class="skills-card mobile-card">
+            <div class="category-title"><i class="bx bx-mobile-alt" aria-hidden="true"></i> Mobil</div>
+            <div class="skills-grid">
+                <div class="skill-item"><div class="skill-dot"></div>Flutter</div>
+                <div class="skill-item"><div class="skill-dot"></div>Dart</div>
+            </div>
+        </div>
+
+        <div class="skills-card ai-card">
+            <div class="category-title"><i class="bx bx-brain" aria-hidden="true"></i> AI Araçları</div>
+            <div class="skills-grid">
+                <div class="skill-item"><div class="skill-dot"></div>Gamma</div>
+                <div class="skill-item"><div class="skill-dot"></div>Gemini</div>
+                <div class="skill-item"><div class="skill-dot"></div>Copilot</div>
+                <div class="skill-item"><div class="skill-dot"></div>ChatGPT</div>
+                <div class="skill-item"><div class="skill-dot"></div>Blackbox AI</div>
+                <div class="skill-item"><div class="skill-dot"></div>Notebook LLM</div>
+            </div>
+        </div>
+
+        <div class="skills-card tools-card">
+            <div class="category-title"><i class="bx bx-wrench" aria-hidden="true"></i> Geliştirme Araçları</div>
+            <div class="skills-grid">
+                <div class="skill-item"><div class="skill-dot"></div>Git</div>
+                <div class="skill-item"><div class="skill-dot"></div>Github</div>
+                <div class="skill-item"><div class="skill-dot"></div>VS Code</div>
+                <div class="skill-item"><div class="skill-dot"></div>VS</div>
+                <div class="skill-item"><div class="skill-dot"></div>Web Storm</div>
+                <div class="skill-item"><div class="skill-dot"></div>Cursor</div>
+                <div class="skill-item"><div class="skill-dot"></div>Google Colab</div>
+                <div class="skill-item"><div class="skill-dot"></div>Jupyter Notebook</div>
+            </div>
+        </div>
+
+        <div class="skills-card uiux-card">
+            <div class="category-title"><i class="bx bx-layout" aria-hidden="true"></i> UI/UX Tasarım</div>
+            <div class="skills-grid">
+                <div class="skill-item"><div class="skill-dot"></div>Figma</div>
+                <div class="skill-item"><div class="skill-dot"></div>Adobe XD</div>
+            </div>
+        </div>
+
+        <div class="skills-card graphic-card">
+            <div class="category-title"><i class="bx bx-paint" aria-hidden="true"></i> Grafik Tasarım</div>
+            <div class="skills-grid">
+                <div class="skill-item"><div class="skill-dot"></div>Photoshop</div>
+                <div class="skill-item"><div class="skill-dot"></div>Illustrator</div>
+                <div class="skill-item"><div class="skill-dot"></div>InDesign</div>
+                <div class="skill-item"><div class="skill-dot"></div>Canva</div>
+                <div class="skill-item"><div class="skill-dot"></div>Affinity</div>
+                <div class="skill-item"><div class="skill-dot"></div>Fotoğrafçılık</div>
+            </div>
+        </div>
+
+        <div class="skills-card marketing-card">
+            <div class="category-title"><i class="bx bx-trending-up" aria-hidden="true"></i> Dijital Pazarlama</div>
+            <div class="skills-grid">
+                <div class="skill-item"><div class="skill-dot"></div>Google Ads</div>
+                <div class="skill-item"><div class="skill-dot"></div>Facebook Ads</div>
+                <div class="skill-item"><div class="skill-dot"></div>Meta Business</div>
+                <div class="skill-item"><div class="skill-dot"></div>SEO / SEM</div>
+                <div class="skill-item"><div class="skill-dot"></div>E-Mail Marketing</div>
+                <div class="skill-item"><div class="skill-dot"></div>Social Media Management</div>
+            </div>
+        </div>
+
+        <div class="skills-card ecommerce-card">
+            <div class="category-title"><i class="bx bx-cart" aria-hidden="true"></i> E-Ticaret</div>
+            <div class="skills-grid">
+                <div class="skill-item"><div class="skill-dot"></div>Shopify</div>
+                <div class="skill-item"><div class="skill-dot"></div>WooCommerce</div>
+                <div class="skill-item"><div class="skill-dot"></div>Pazaryeri Entegrasyonu</div>
+                <div class="skill-item"><div class="skill-dot"></div>Ödeme Sistemleri</div>
+            </div>
+        </div>
+
+        <div class="skills-card education-card">
+            <div class="category-title"><i class="bx bx-chalkboard" aria-hidden="true"></i> Bilgisayar Öğretmenliği</div>
+            <div class="skills-grid">
+                <div class="skill-item"><div class="skill-dot"></div>Eğitim Teknolojileri</div>
+                <div class="skill-item"><div class="skill-dot"></div>Müfredat Tasarımı</div>
+                <div class="skill-item"><div class="skill-dot"></div>LMS Yönetimi</div>
+                <div class="skill-item"><div class="skill-dot"></div>Robotik Kodlama</div>
+            </div>
+        </div>
+
+        <div class="skills-card cms-card">
+            <div class="category-title"><i class="bx bx-edit" aria-hidden="true"></i> CMS</div>
+            <div class="skills-grid">
+                <div class="skill-item"><div class="skill-dot"></div>WordPress</div>
+                <div class="skill-item"><div class="skill-dot"></div>Blogger</div>
+                <div class="skill-item"><div class="skill-dot"></div>Webflow</div>
+                <div class="skill-item"><div class="skill-dot"></div>Wix</div>
+                <div class="skill-item"><div class="skill-dot"></div>Weebly
+                </div>
+                <div class="skill-item"><div class="skill-dot"></div>Joomla
+                </div>
+            </div>
+        </div>
+
+        <div class="skills-card d3-card">
+            <div class="category-title"><i class="bx bx-cube" aria-hidden="true"></i> 3D Modelleme</div>
+            <div class="skills-grid">
+                <div class="skill-item"><div class="skill-dot"></div>Blender</div>
+                <div class="skill-item"><div class="skill-dot"></div>3dsMax</div>
+            </div>
+        </div>
+
+        <div class="skills-card">
+            <div class="category-title"><i class="bx bx-video" aria-hidden="true"></i> Video Kurgu</div>
+            <div class="skills-grid">
+                <div class="skill-item"><div class="skill-dot"></div>Premiere Pro</div>
+                <div class="skill-item"><div class="skill-dot"></div>After Effects</div>
+                <div class="skill-item"><div class="skill-dot"></div>CapCut (Pro)</div>
+                <div class="skill-item"><div class="skill-dot"></div>Camtasia Studio</div>
+            </div>
+        </div>
+
+        <div class="skills-card office-card">
+    <div class="category-title">
+        <i class="bx bx-file" aria-hidden="true"></i> Ofis Uygulamaları
+    </div>
+    <div class="skills-grid">
+        <div class="skill-item">
+            <div class="skill-dot"></div>Microsoft Word
+        </div>
+        <div class="skill-item">
+            <div class="skill-dot"></div>Microsoft Excel
+        </div>
+        <div class="skill-item">
+            <div class="skill-dot"></div>Microsoft PowerPoint
+        </div>
+        <div class="skill-item">
+            <div class="skill-dot"></div>Microsoft Outlook
+        </div>
+        <div class="skill-item">
+            <div class="skill-dot"></div>Trello
+        </div>
+        <div class="skill-item">
+            <div class="skill-dot"></div>Notion
+        </div>
+        <div class="skill-item">
+            <div class="skill-dot"></div>SPSS
+        </div>
+    </div>
+</div>
+
+
+    </div>
+</section>
+    <!-- YETENEKLER BÖLÜMÜ BİTİŞ -->
+
+
+    <!-- SİZDEN GELENLER BÖLÜMÜ BAŞLANGIÇ -->
+
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonials-title">
+        <div class="testimonials-box">
+            <div class="section-head" data-reveal>
+                <h2 class="heading" id="testimonials-title"> Sizden <span>Gelenler</span> </h2>
+                <div class="skills-header">
+        <p>"Profesyonel yolculuğumda bana eşlik edenlerin gözünden; ortak çalışma süreçlerimize ve elde ettiğimiz sonuçlara dair görüşler."</p>
+        <div class="header-line"></div>
+    </div>
+            </div>
+<div class="wrapper" data-reveal>
+
+           <div class="testimonial-item">
+            <div class="testimonial-head">
+                <img src="img/Cenk.jpg" alt="Cenk Caner" loading="lazy" decoding="async" width="800" height="800">
+                <div class="testimonial-meta">
+                    <h2>Cenk CANER</h2>
+                        <div class="rating" role="img" aria-label="5 üzerinden 5 yıldız">
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    </div>
+                </div>
+            </div>
+            <p>Berke, birlikte çalışmak için harika bir profesyoneldi. Farklı projelerde birlikte çalıştık ve bana web tasarım süreçlerini anlamamda ve işe başlamamda çok yardımcı oldu. İş ahlakı kusursuz ve birlikte çalışması çok kolay. Yardım ve rehberlik istediğinizde elinden gelenin en iyisini yapıyor. Çok teşekkürler, Berke!</p>
+           </div> 
+
+           <div class="testimonial-item">
+            <div class="testimonial-head">
+                <img src="img/Rabia.jpg" alt="Rabia Sayan" loading="lazy" decoding="async" width="800" height="800">
+                <div class="testimonial-meta">
+                    <h2>Rabia SAYAN</h2>
+                        <div class="rating" role="img" aria-label="5 üzerinden 5 yıldız">
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    </div>
+                </div>
+            </div>
+            <p>Berke topluluk birlikte yönetiminde bulunduğumuz arkadaşım. kendisi özellikle bu teknolojiye daha çok ihtiyaç duyduğumuz dönemde teknolojide, sosyal medya platformlarında bizim başvuracağımız kişiydi. Ve bu süreci çok güzel yönetti. sosyal medya, web tasarım, teknoloji ile ilgili konularında berke önerebileceğim ilk insanlar arasındadır. </p>
+           </div> 
+
+           <div class="testimonial-item">
+            <div class="testimonial-head">
+                <img src="img/Kadir.jpg" alt="Kadir Baran Taş" loading="lazy" decoding="async" width="800" height="800">
+                <div class="testimonial-meta">
+                    <h2>Kadir Baran TAŞ</h2>
+                        <div class="rating" role="img" aria-label="5 üzerinden 5 yıldız">
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    <i class="bx bxs-star" style="color:gold" aria-hidden="true"></i>
+    </div>
+                </div>
+            </div>
+            <p>Berke ile birçok projede birlikte çalıştık. Kendisi ekip çalışmasına uygun ve yatkın bir bireydir. Özellikle YouTube, instagram vb. sosyal ağların kullanımında oldukça becerikli ve alanında güzel işler çıkarmaktadır. Online etkinliklerin oluşumunda aktif bir rol almış ve etkinliklerin video editlemesinde, YouTube’a yüklenmesinde iyi işler çıkarmıştır. Sorumluluk ve görev bilincini tam anlamıyla yerine getiren birisidir. </p>
+           </div> 
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SİZDEN GELENLER BÖLÜMÜ BİTİŞ -->
+
+
+    <!-- İLETİŞİM BÖLÜMÜ BAŞLANGIÇ -->
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="section-head contact-header" data-reveal>
+        <h2 class="heading" id="contact-title">Hadi <span>Haberleşelim</span></h2>
+        <p class="sub-text">"Sorularınız, iş birliği teklifleriniz ve projeleriniz için aşağıdaki kanallardan benimle doğrudan iletişime geçebilirsiniz."</p>
+        <div class="header-line"></div>
+    </div>
+
+    <div class="contact-main" data-reveal>
+        <h3>İletişime Geçin</h3>
+        <p>"Tasarım ve yazılımın gücünü birleştirebileceğimiz heyecan verici projeler üzerinde çalışmak, yeni fikirleri hayata geçirmek veya teknoloji hakkında fikir alışverişinde bulunmak için benimle dilediğiniz zaman iletişime geçebilirsiniz."</p>
+        
+        <div class="email-display">
+            <i class="bx bx-envelope" aria-hidden="true"></i>
+            <span>berkemertozturk1997@gmail.com</span>
+        </div>
+    </div>
+
+    <div class="contact-grid" data-reveal>
+        <a href="https://www.linkedin.com/in/starlordberke/" class="contact-card">
+            <div class="card-icon linkedin"><i class="bx bxl-linkedin" aria-hidden="true"></i></div>
+            <h4>LinkedIn</h4>
+            <p>Profesyonel ağım</p>
+        </a>
+
+        <a href="https://github.com/StarLordBerke" class="contact-card">
+            <div class="card-icon github"><i class="bx bxl-github" aria-hidden="true"></i></div>
+            <h4>GitHub</h4>
+            <p>Kod depom</p>
+        </a>
+
+        <a href="https://www.behance.net/StarLordBerke" class="contact-card">
+            <div class="card-icon social"><i class="bx bxl-behance" aria-hidden="true"></i></div>
+            <h4>Behance</h4>
+            <p>Tasarım portfolyom</p>
+        </a>
+
+        <a href="mailto:berkemertozturk1997@gmail.com" class="contact-card">
+            <div class="card-icon email"><i class="bx bx-envelope" aria-hidden="true"></i></div>
+            <h4>E-posta</h4>
+            <p>Direkt iletişim</p>
+        </a>
+    </div>
+</section>
+
+<!-- İletişim Formu Başlangıç -->
+    <section class="contact-form-section" id="contact-form" aria-labelledby="contact-form-title">
+    <div class="contact-container" data-reveal>
+        <h2 class="heading" id="contact-form-title">İletişim <span>Formu</span></h2>
+        <div class="header-line"></div>
+
+        <form action="https://formspree.io/f/xdawazad" method="POST" class="contact-form">
+            <div class="input-group">
+                <div class="input-box">
+                    <label class="sr-only" for="full_name">Ad Soyad</label>
+                    <input type="text" id="full_name" name="full_name" placeholder="Ad Soyad" autocomplete="name" required>
+                </div>
+                <div class="input-box">
+                    <label class="sr-only" for="email">E-posta Adresiniz</label>
+                    <input type="email" id="email" name="email" placeholder="E-posta Adresiniz" autocomplete="email" required>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <div class="input-box">
+                    <label class="sr-only" for="phone">Telefon Numaranız</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Telefon Numaranız" autocomplete="tel">
+                </div>
+                <div class="input-box">
+                    <label class="sr-only" for="subject">Konu</label>
+                    <input type="text" id="subject" name="subject" placeholder="Konu">
+                </div>
+            </div>
+
+            <div class="input-box textarea-box">
+                <label class="sr-only" for="message">Mesajınız</label>
+                <textarea id="message" name="message" cols="30" rows="10" placeholder="Mesajınız..." required></textarea>
+            </div>
+
+            <div class="btn-container">
+                <button type="submit" class="btn">Mesajı Gönder</button>
+            </div>
+        </form>
+    </div>
+</section>
+    <!-- İletişim Formu Bitiş -->
+
+     <!-- İLETİŞİM BÖLÜMÜ BİTİŞ -->
+
+
+     </main>
+
+    <!-- FOOTER BÖLÜMÜ BAŞLANGIÇ -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-box"><i class="bx bx-code-alt" aria-hidden="true"></i></div>
+                        <h2><a href="#home">Berke Mert <span>ÖZTÜRK</span></a></h2>
+                    </div>
+                    <p class="footer-tagline">Web Developer & Graphic Designer</p>
+                </div>
+
+                <div class="footer-info">
+                    <p class="footer-desc">"Tasarımın yaratıcı gücünü yazılımın teknik disipliniyle birleştiren bir Dijital Mimârım. Web geliştirme ve grafik tasarım projelerimle üretiyor, Bilişim Teknolojileri öğretmeni kimliğimle geleceğin yeteneklerine rehberlik ediyorum."</p>
+                    <div class="footer-socials" aria-label="Sosyal medya bağlantıları">
+                        <a href="https://www.youtube.com/@sibermega" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="bx bxl-youtube" aria-hidden="true"></i></a>
+                        <a href="https://x.com/StarLordBerke" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bx bxl-twitter" aria-hidden="true"></i></a>
+                        <a href="https://www.facebook.com/starlordberke/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bx bxl-facebook" aria-hidden="true"></i></a>
+                        <a href="https://www.instagram.com/starlordberke2/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bx bxl-instagram" aria-hidden="true"></i></a>
+                        <a href="https://tr.pinterest.com/StarLordBerke/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><i class="bx bxl-pinterest-alt" aria-hidden="true"></i></a>
+                        <a href="https://medium.com/@starlordberke" target="_blank" rel="noopener noreferrer" aria-label="Medium"><i class="bx bxl-medium" aria-hidden="true"></i></a>
+                        <a href="https://www.sibermega.com.tr" target="_blank" rel="noopener noreferrer" aria-label="Siber Mega web sitesi"><i class="bx bx-world" aria-hidden="true"></i></a>
+                        <a href="https://linktr.ee/StarLordBerke" target="_blank" rel="noopener noreferrer" aria-label="Linktree"><i class="bx bx-link" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026<a href="#home"><span> Berke Mert ÖZTÜRK.</span></a> Tüm hakları saklıdır.</p>
+            <p>Built with ❤️ and ☕ in Turkey</p>
+            </div>
+        </div>
+    </footer>
+     <!-- FOOTER BÖLÜMÜ BİTİŞ -->
+
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+        <button type="button" class="close-lightbox" aria-label="Kapat">&times;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <div id="lightbox-details" class="lightbox-details">
+                <h3 id="lb-title"></h3>
+                <p id="lb-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="cert-lightbox" class="cert-lightbox" role="dialog" aria-modal="true" aria-labelledby="cert-lb-title" hidden>
+        <button type="button" class="close-cert" aria-label="Kapat">&times;</button>
+        <div class="cert-lightbox-content">
+            <img id="cert-lightbox-img" src="" alt="">
+            <div class="cert-lightbox-details">
+                <h3 id="cert-lb-title"></h3>
+                <p id="cert-lb-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <div id="video-lightbox" class="lightbox video-lightbox" role="dialog" aria-modal="true" aria-labelledby="video-lb-title" hidden>
+        <button type="button" class="close-video" aria-label="Kapat">&times;</button>
+        <div class="video-lightbox-content">
+            <div class="video-frame" id="video-frame"></div>
+            <div class="video-lightbox-details">
+                <h3 id="video-lb-title"></h3>
+                <a id="video-lb-link" class="video-yt-link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><i class="bx bxl-youtube" aria-hidden="true"></i>YouTube'da aç</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI ASİSTAN BAŞLANGIÇ -->
+    <button type="button" class="chat-fab" id="chat-launcher" aria-label="AI asistana soru sor" aria-expanded="false" aria-controls="chat-panel">
+        <i class="bx bx-bot" aria-hidden="true"></i>
+        <span class="chat-fab-badge" aria-hidden="true">AI</span>
+    </button>
+
+    <section class="chat-panel" id="chat-panel" role="dialog" aria-labelledby="chat-title" data-endpoint="api/chat" hidden>
+        <header class="chat-head">
+            <span class="chat-avatar" aria-hidden="true"><i class="bx bx-bot"></i></span>
+            <div class="chat-title-wrap">
+                <h2 id="chat-title">Portfolyo Asistanı</h2>
+                <p><span class="chat-status" aria-hidden="true"></span>Gemini destekli · ücretsiz</p>
+            </div>
+            <button type="button" class="chat-close" id="chat-close" aria-label="Asistanı kapat"><i class="bx bx-x" aria-hidden="true"></i></button>
+        </header>
+
+        <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Sohbet geçmişi" tabindex="0"></div>
+
+        <div class="chat-chips" id="chat-chips" aria-label="Önerilen sorular">
+            <button type="button" class="chat-chip" data-question="Deneyimin neler?">Deneyimin neler?</button>
+            <button type="button" class="chat-chip" data-question="Projelerin neler?">Projelerin neler?</button>
+            <button type="button" class="chat-chip" data-question="Hangi teknolojileri kullanıyorsun?">Hangi teknolojileri kullanıyorsun?</button>
+            <button type="button" class="chat-chip" data-question="CV'ne nasıl ulaşırım?">CV'ne nasıl ulaşırım?</button>
+            <button type="button" class="chat-chip" data-question="İletişim bilgilerin neler?">İletişim bilgilerin neler?</button>
+        </div>
+
+        <form class="chat-form" id="chat-form" autocomplete="off">
+            <label class="sr-only" for="chat-input">Sorunuz</label>
+            <input type="text" id="chat-input" name="message" placeholder="Bir soru yaz..." maxlength="800" autocomplete="off" enterkeyhint="send">
+            <button type="submit" class="chat-send" id="chat-send" aria-label="Gönder"><i class="bx bx-send" aria-hidden="true"></i></button>
+        </form>
+        <p class="chat-footnote">Yanıtlar yapay zekâ tarafından üretilir; önemli bilgileri doğrulayın.</p>
+    </section>
+    <!-- AI ASİSTAN BİTİŞ -->
+
+    <script src="script.js"></script>
+
+    
+    
+</body>
+</html>
+
+
+ 
+                
+                
+                
+                
+
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
